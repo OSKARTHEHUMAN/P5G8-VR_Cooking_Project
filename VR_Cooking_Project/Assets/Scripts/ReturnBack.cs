@@ -8,46 +8,66 @@ public class ReturnBack : MonoBehaviour
     public GameObject returnSpot;
     public GameObject thisGameObject;
     public bool held = false;
+    public bool return2Spot = true;
+    public bool snapped = false;
     public float timeToReturn;
     public float currentTime;
     public string nameCollider;
 
     public void Start()
     {
-        //thisGameObject = gameObject.GetComponent<GameObject>();
+        thisGameObject = gameObject;
 
     }
-
-    /*public void OnCollisionEnter(Collision collision)
+    public void Update()
     {
-        if (collision.gameObject.layer == 6)
+        if(snapped == true)
         {
-            held = true;
+            thisGameObject.transform.position = returnSpot.transform.position;
+            thisGameObject.transform.rotation = returnSpot.transform.rotation;
         }
+    }
+
+    public void OnCollisionEnter(Collision collision)
+    {
+        if (collision.gameObject.tag == "SnapSpot" && collision.gameObject.name == nameCollider)
+        {
+            returnSpot = collision.gameObject;
+            thisGameObject.GetComponent<Rigidbody>().useGravity = false;
+            //thisGameObject.GetComponent<BoxCollider>().enabled = false;
+            thisGameObject.GetComponent<Rigidbody>().isKinematic = true;
+            thisGameObject.transform.position = collision.gameObject.transform.position;
+            thisGameObject.transform.rotation = collision.gameObject.transform.rotation;
+            snapped = true;
+            Debug.Log("Touching");
+        }
+        Debug.Log("Colliding");
         
     }
     public void OnCollisionExit(Collision collision)
     {
-        if (collision.gameObject.layer == 6)
-        {
-            held = false;
-            StartCoroutine(TimerForReturning());
-            thisGameObject.transform.position = returnSpot.transform.position;
-            thisGameObject.transform.rotation = returnSpot.transform.rotation;
-        }
-            
         
-    }*/
+
+
+    }
     public void HeldObject()
     {
         held = true;
-        
+        snapped = false;
+        thisGameObject.GetComponent<Rigidbody>().useGravity = true;
+        //thisGameObject.GetComponent<BoxCollider>().enabled = true;
+        thisGameObject.GetComponent<Rigidbody>().isKinematic = false;
+
     }
     public void UnHeld()
     {
         held = false;
-        currentTime = 0;
-        StartCoroutine(TimerForReturning());
+        if(return2Spot == true)
+        {
+            currentTime = 0;
+            StartCoroutine(TimerForReturning());
+        }
+        
         
     }
     public IEnumerator TimerForReturning()
