@@ -2707,8 +2707,8 @@ GameObject:
   m_Component:
   - component: {fileID: 541620308}
   - component: {fileID: 541620307}
-  - component: {fileID: 541620306}
   - component: {fileID: 541620305}
+  - component: {fileID: 541620306}
   - component: {fileID: 541620304}
   m_Layer: 0
   m_Name: PotLid
@@ -2736,7 +2736,7 @@ MonoBehaviour:
   snapped: 0
   timeToReturn: 0
   currentTime: 0
-  nameCollider: SnapSpotLid
+  nameCollider: SpotLid
 --- !u!114 &541620305
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2885,8 +2885,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.34399438, y: 0.04914093, z: 0.34980428}
-  m_Center: {x: 0.00019621849, y: 0.00069487095, z: 0.0064302683}
+  m_Size: {x: 0.34399438, y: 0.060524106, z: 0.34980428}
+  m_Center: {x: 0.00019621849, y: -0.004996717, z: 0.0064302683}
 --- !u!54 &541620307
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -2913,7 +2913,7 @@ Rigidbody:
   m_IsKinematic: 0
   m_Interpolate: 1
   m_Constraints: 0
-  m_CollisionDetection: 1
+  m_CollisionDetection: 2
 --- !u!4 &541620308
 Transform:
   m_ObjectHideFlags: 0
@@ -4844,7 +4844,7 @@ GameObject:
   - component: {fileID: 1286605079}
   - component: {fileID: 1286605080}
   m_Layer: 0
-  m_Name: SnapSpotLid
+  m_Name: SpotLid
   m_TagString: SnapSpot
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4859,7 +4859,7 @@ Transform:
   m_GameObject: {fileID: 1286605078}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 1.694, z: 0}
+  m_LocalPosition: {x: 0, y: 1.636, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4884,8 +4884,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 2.0088131, y: 0.97709024, z: 2.0161662}
-  m_Center: {x: -0.0024987145, y: 0.4753857, z: 0.003396771}
+  m_Size: {x: 2.0088131, y: 0.15039161, z: 2.0161662}
+  m_Center: {x: -0.0024987145, y: 0.062036395, z: 0.003396771}
 --- !u!1001 &1369360333
 PrefabInstance:
   m_ObjectHideFlags: 0

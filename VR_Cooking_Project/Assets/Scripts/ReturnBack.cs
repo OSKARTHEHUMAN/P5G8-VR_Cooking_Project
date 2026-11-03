@@ -14,7 +14,7 @@ public class ReturnBack : MonoBehaviour
     public float currentTime;
     public string nameCollider;
 
-    public void Start()
+    public void Awake()
     {
         thisGameObject = gameObject;
 
@@ -43,12 +43,6 @@ public class ReturnBack : MonoBehaviour
         }
         Debug.Log("Colliding");
         
-    }
-    public void OnCollisionExit(Collision collision)
-    {
-        
-
-
     }
     public void HeldObject()
     {
