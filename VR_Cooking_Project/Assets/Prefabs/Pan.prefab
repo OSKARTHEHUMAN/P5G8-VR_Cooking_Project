@@ -22,15 +22,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 76f1b00be9b67b442b4ca8fbe712960b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.074329
+      value: 2.0152557
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 76f1b00be9b67b442b4ca8fbe712960b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.317
+      value: 1.183
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 76f1b00be9b67b442b4ca8fbe712960b, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.003394468
+      value: 0.515
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 76f1b00be9b67b442b4ca8fbe712960b, type: 3}
       propertyPath: m_LocalRotation.w
@@ -86,6 +86,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 76f1b00be9b67b442b4ca8fbe712960b, type: 3}
       insertIndex: -1
       addedObject: {fileID: 6602705081433266105}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 76f1b00be9b67b442b4ca8fbe712960b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6430404049350092601}
   m_SourcePrefab: {fileID: 100100000, guid: 76f1b00be9b67b442b4ca8fbe712960b, type: 3}
 --- !u!1 &3481049042200746597 stripped
 GameObject:
@@ -315,3 +318,17 @@ MonoBehaviour:
   m_LimitAngularVelocity: 0
   m_MaxLinearVelocityDelta: 10
   m_MaxAngularVelocityDelta: 20
+--- !u!114 &6430404049350092601
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3481049042200746597}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 626fee9ddf1ab6e45a2003f63622186b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pan
+  fryAmount: 0
+  coolOffAmount: 0.1

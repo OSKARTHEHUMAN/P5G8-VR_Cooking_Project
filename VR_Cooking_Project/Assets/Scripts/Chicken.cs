@@ -17,7 +17,7 @@ public class Chicken : MonoBehaviour, iFryable
         {
             renderer.material.SetFloat("_Cookedness", fryStatus / 100);
         }
-        else if(fryStatus > 100 && fryStatus <= 100)
+        else if(fryStatus > 100 && fryStatus <= 200)
         {
             renderer.material.SetFloat("_Overdoneness", (fryStatus - 100)/100);
         }

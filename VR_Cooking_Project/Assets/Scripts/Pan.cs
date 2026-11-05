@@ -1,9 +1,11 @@
 using UnityEngine;
 using System.Collections.Generic;
 
-public class Pan : MonoBehaviour
+public class Pan : MonoBehaviour, iHeatable
 {
-    [SerializeField] float fryAmount = 2;
+    public float fryAmount = 0;
+    [SerializeField] float coolOffAmount = 0.1f;
+
     List<iFryable> fryingList = new List<iFryable>();
     void OnCollisionEnter(Collision collision)
     {
@@ -12,6 +14,8 @@ public class Pan : MonoBehaviour
         {
             fryingList.Add(fry);
         }
+
+
     }
     void OnCollisionExit(Collision collision)
     {
@@ -28,6 +32,16 @@ public class Pan : MonoBehaviour
             fry.Fry(fryAmount*Time.fixedDeltaTime);
         }
 
+        fryAmount -= coolOffAmount * Time.fixedDeltaTime;
+
+    }
+
+    public void Heat (float amount, float max)
+    {
+        if (fryAmount < max)
+        {
+            fryAmount += amount;
+        }
     }
 
 }
