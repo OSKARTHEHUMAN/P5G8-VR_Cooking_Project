@@ -22,15 +22,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 3b060ff4995c5df47af4f4bafc46ef9a, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.677
+      value: 1.895
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 3b060ff4995c5df47af4f4bafc46ef9a, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.0164073
+      value: 1.455
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 3b060ff4995c5df47af4f4bafc46ef9a, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 2.142
+      value: 1.035
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 3b060ff4995c5df47af4f4bafc46ef9a, type: 3}
       propertyPath: m_LocalRotation.w
@@ -38,7 +38,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 3b060ff4995c5df47af4f4bafc46ef9a, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0.7071068
+      value: 0.7071068
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 3b060ff4995c5df47af4f4bafc46ef9a, type: 3}
       propertyPath: m_LocalRotation.y
@@ -46,11 +46,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 3b060ff4995c5df47af4f4bafc46ef9a, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 3b060ff4995c5df47af4f4bafc46ef9a, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
+      value: 90
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 3b060ff4995c5df47af4f4bafc46ef9a, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
@@ -64,6 +64,10 @@ PrefabInstance:
       propertyPath: m_ConstrainProportionsScale
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 3b060ff4995c5df47af4f4bafc46ef9a, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 2ead43d591be4ed40a245b6ced32b057, type: 2}
     - target: {fileID: 919132149155446097, guid: 3b060ff4995c5df47af4f4bafc46ef9a, type: 3}
       propertyPath: m_Name
       value: chicken_breast
@@ -85,6 +89,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 3b060ff4995c5df47af4f4bafc46ef9a, type: 3}
       insertIndex: -1
       addedObject: {fileID: 3891137383755725336}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 3b060ff4995c5df47af4f4bafc46ef9a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1437432135596833911}
   m_SourcePrefab: {fileID: 100100000, guid: 3b060ff4995c5df47af4f4bafc46ef9a, type: 3}
 --- !u!1 &7300910650606272206 stripped
 GameObject:
@@ -269,3 +276,16 @@ MonoBehaviour:
   m_LimitAngularVelocity: 0
   m_MaxLinearVelocityDelta: 10
   m_MaxAngularVelocityDelta: 20
+--- !u!114 &1437432135596833911
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7300910650606272206}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 319dc286accaed2409533ed5f4d69ac6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Chicken
+  fryStatus: 0
