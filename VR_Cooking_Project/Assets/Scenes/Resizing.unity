@@ -2104,15 +2104,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 63e2d02bfd1581c4682531f390dff4f6, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.95201933
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 63e2d02bfd1581c4682531f390dff4f6, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.0755568
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 63e2d02bfd1581c4682531f390dff4f6, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 1.7802098
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 63e2d02bfd1581c4682531f390dff4f6, type: 3}
       propertyPath: m_LocalRotation.w
@@ -2147,6 +2147,10 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: -5568371526223589888, guid: 63e2d02bfd1581c4682531f390dff4f6, type: 3}
+      propertyPath: m_Name
+      value: SquashObject
+      objectReference: {fileID: 0}
+    - target: {fileID: -5568371526223589888, guid: 63e2d02bfd1581c4682531f390dff4f6, type: 3}
       propertyPath: m_TagString
       value: Cuttable
       objectReference: {fileID: 0}
@@ -2164,15 +2168,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -2577548232221058511, guid: 63e2d02bfd1581c4682531f390dff4f6, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: -0.9520193
       objectReference: {fileID: 0}
     - target: {fileID: -2577548232221058511, guid: 63e2d02bfd1581c4682531f390dff4f6, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 1.075557
       objectReference: {fileID: 0}
     - target: {fileID: -2577548232221058511, guid: 63e2d02bfd1581c4682531f390dff4f6, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0
+      value: 1.78021
       objectReference: {fileID: 0}
     - target: {fileID: -2577548232221058511, guid: 63e2d02bfd1581c4682531f390dff4f6, type: 3}
       propertyPath: m_LocalRotation.w
@@ -2207,7 +2211,8 @@ PrefabInstance:
       value: Untagged
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 8821623529969584324, guid: 63e2d02bfd1581c4682531f390dff4f6, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: -5568371526223589888, guid: 63e2d02bfd1581c4682531f390dff4f6, type: 3}
