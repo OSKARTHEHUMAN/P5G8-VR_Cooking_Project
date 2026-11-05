@@ -141,7 +141,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 626fee9ddf1ab6e45a2003f63622186b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Pan
-  fryAmount: 2
+  fryAmount: 5
 --- !u!1 &43070164
 GameObject:
   m_ObjectHideFlags: 0
@@ -1667,24 +1667,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.1607875, y: 0.020171773, z: 0.019999994}
   m_Center: {x: -0.57039374, y: -0.000075281605, z: -1.3692724e-16}
---- !u!1 &136705131 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 7300910650606272206, guid: 4c1f160cd74f0614fa33fabf51fa7564, type: 3}
-  m_PrefabInstance: {fileID: 7292352472127776767}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &136705132
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 136705131}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 319dc286accaed2409533ed5f4d69ac6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Chicken
-  fryStatus: 0
 --- !u!1 &150143042
 GameObject:
   m_ObjectHideFlags: 0
@@ -4224,6 +4206,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KnifeScript
   sliceCooldown: 1
+  minSize: 0
 --- !u!1 &1049170914 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -5568371526223589888, guid: 63e2d02bfd1581c4682531f390dff4f6, type: 3}
@@ -7910,10 +7893,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 7300910650606272206, guid: 4c1f160cd74f0614fa33fabf51fa7564, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 136705132}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 4c1f160cd74f0614fa33fabf51fa7564, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
