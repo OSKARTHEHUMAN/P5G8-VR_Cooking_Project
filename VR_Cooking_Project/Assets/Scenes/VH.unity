@@ -3160,7 +3160,7 @@ MonoBehaviour:
   pot: 0
   timeToReturn: 3
   currentTime: 0
-  nameCollider: Sphere
+  nameCollider: ReturnSpot
 --- !u!1 &541620303
 GameObject:
   m_ObjectHideFlags: 0
@@ -5832,7 +5832,7 @@ GameObject:
   - component: {fileID: 1419326535}
   m_Layer: 0
   m_Name: ReturnSpot
-  m_TagString: Untagged
+  m_TagString: SnapSpot
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -5846,7 +5846,7 @@ Transform:
   m_GameObject: {fileID: 1419326534}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.046, z: 0}
+  m_LocalPosition: {x: -0.272, y: 0.072, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6265,7 +6265,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 76f1b00be9b67b442b4ca8fbe712960b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.065
+      value: 1.317
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 76f1b00be9b67b442b4ca8fbe712960b, type: 3}
       propertyPath: m_LocalPosition.z
