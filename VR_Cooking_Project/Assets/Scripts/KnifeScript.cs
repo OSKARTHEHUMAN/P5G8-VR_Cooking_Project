@@ -27,14 +27,18 @@ public class KnifeScript : MonoBehaviour
                 newMeshes.Item1.SetActive(true); // New objects are now visible
                 newMeshes.Item2.SetActive(true);
                 Vector3 boundsSize1 = newMeshes.Item1.GetComponent<MeshFilter>().mesh.bounds.size; // Find bound sizes
-                if (boundsSize1.x < minSize || boundsSize1.y < minSize || boundsSize1.z < minSize) // Check if new object is too small to cut again
+                Vector3 scale1 = newMeshes.Item1.transform.localScale; // Find scale
+                Debug.Log(boundsSize1.x * scale1.x + " " + boundsSize1.y * scale1.y + " " + boundsSize1.z * scale1.z);
+                if (boundsSize1.x * scale1.x < minSize || boundsSize1.y * scale1.y < minSize || boundsSize1.z * scale1.z < minSize) // Check if new object is too small to cut again
                 {
                     Destroy(newMeshes.Item1.GetComponent<XRGrabInteractable>());
                     Destroy(newMeshes.Item1.GetComponent<Rigidbody>());
                     Destroy(newMeshes.Item1.GetComponent<MeshCollider>());
                 }
                 Vector3 boundsSize2 = newMeshes.Item2.GetComponent<MeshFilter>().mesh.bounds.size;
-                if (boundsSize2.x < minSize || boundsSize2.y < minSize || boundsSize2.z < minSize)
+                Vector3 scale2 = newMeshes.Item1.transform.localScale;
+                Debug.Log(boundsSize2.x * scale2.x + " " + boundsSize2.y * scale2.y + " " + boundsSize2.z * scale2.z);
+                if (boundsSize2.x * scale2.x < minSize || boundsSize2.y * scale2.y < minSize || boundsSize2.z * scale2.z < minSize)
                 {
                     Destroy(newMeshes.Item2.GetComponent<XRGrabInteractable>());
                     Destroy(newMeshes.Item2.GetComponent<Rigidbody>());
