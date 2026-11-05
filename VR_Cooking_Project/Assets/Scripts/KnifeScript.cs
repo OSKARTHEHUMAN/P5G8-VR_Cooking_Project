@@ -1,41 +1,56 @@
 using UnityEngine;
 using Hanzzz.MeshSlicerFree;
 using System.Collections;
+using UnityEngine.XR.Interaction.Toolkit.Interactables;
 
 public class KnifeScript : MonoBehaviour
 {
     MeshSlicer meshSlicer = new MeshSlicer();
     bool canSlice = true;
     public float sliceCooldown;
+    public float minSize;
+
     private void OnCollisionEnter(Collision collision)
     {
-        Debug.Log("Colliding");
+        // Check if the collision should allow cutting
         if (collision.gameObject.tag == "Cuttable" && canSlice)
         {
-            canSlice = false;
-            Debug.Log("Cutting");
-            collision.gameObject.SetActive(false);
-            Debug.Log("Set False");
-            (GameObject, GameObject) newMeshes = meshSlicer.Slice(collision.gameObject, (collision.GetContact(0).point - transform.forward - transform.up, collision.GetContact(0).point - transform.forward + transform.up, collision.GetContact(0).point + transform.forward - transform.up), null);
-            Debug.Log("Cut done");
-            if (newMeshes.Item1 != null)
+            canSlice = false; // Makes sure you can't cut multiple times in short succession
+            collision.gameObject.SetActive(false); // Deactivates the hit gameobject
+            Vector3 contactPoint = collision.GetContact(0).point; // Gets the first point of contact between collisions
+            (GameObject, GameObject) newMeshes = meshSlicer.Slice(collision.gameObject, (contactPoint - transform.right - transform.forward, contactPoint - transform.right + transform.forward, contactPoint + transform.right - transform.forward), null); // Slices the gameobject into two
+            if (newMeshes.Item1 != null) // Makes sure the plane intersected the gameobject
             {
-                Destroy(collision.gameObject);
-                Debug.Log("Deleted");
-                newMeshes.Item1.GetComponent<MeshCollider>().sharedMesh = newMeshes.Item1.GetComponent<MeshFilter>().sharedMesh;
-                Debug.Log("mesh 1 collider");
+                Destroy(collision.gameObject); // Old object is no longer needed
+                newMeshes.Item1.GetComponent<MeshCollider>().sharedMesh = newMeshes.Item1.GetComponent<MeshFilter>().sharedMesh; // Updates mesh colliders
                 newMeshes.Item2.GetComponent<MeshCollider>().sharedMesh = newMeshes.Item2.GetComponent<MeshFilter>().sharedMesh;
-                Debug.Log("mesh 2 collider");
-                newMeshes.Item1.SetActive(true);
+                newMeshes.Item1.SetActive(true); // New objects are now visible
                 newMeshes.Item2.SetActive(true);
-                Debug.Log(newMeshes.Item1.gameObject.name);
-                Debug.Log(newMeshes.Item2.gameObject.name);
+                Vector3 boundsSize1 = newMeshes.Item1.GetComponent<MeshFilter>().mesh.bounds.size; // Find bound sizes
+                if (boundsSize1.x < minSize || boundsSize1.y < minSize || boundsSize1.z < minSize) // Check if new object is too small to cut again
+                {
+                    Destroy(newMeshes.Item1.GetComponent<XRGrabInteractable>());
+                    Destroy(newMeshes.Item1.GetComponent<Rigidbody>());
+                    Destroy(newMeshes.Item1.GetComponent<MeshCollider>());
+                }
+                Vector3 boundsSize2 = newMeshes.Item2.GetComponent<MeshFilter>().mesh.bounds.size;
+                if (boundsSize2.x < minSize || boundsSize2.y < minSize || boundsSize2.z < minSize)
+                {
+                    Destroy(newMeshes.Item2.GetComponent<XRGrabInteractable>());
+                    Destroy(newMeshes.Item2.GetComponent<Rigidbody>());
+                    Destroy(newMeshes.Item2.GetComponent<MeshCollider>());
+                }
             }
-            StartCoroutine(WaitToSlice());
+            else
+            {
+                collision.gameObject.SetActive(true); // No new objects were made so the old one becomes visible again
+            }
+
+            StartCoroutine(WaitToSlice()); // Start a cooldown
         }
     }
 
-    IEnumerator WaitToSlice()
+    IEnumerator WaitToSlice() // Slice cooldown coroutine
     {
         yield return new WaitForSeconds(sliceCooldown);
         canSlice = true;
