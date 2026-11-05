@@ -2,6 +2,8 @@ using System.Collections;
 using Unity.XR.CoreUtils;
 using UnityEngine;
 using UnityEngine.XR;
+using UnityEngine.XR.Interaction.Toolkit;
+using UnityEngine.XR.Interaction.Toolkit.Interactables;
 using UnityEngine.XR.Interaction.Toolkit.Interactors;
 
 public class ReturnBack : MonoBehaviour
@@ -19,27 +21,37 @@ public class ReturnBack : MonoBehaviour
 
     public void Awake()
     {
+        //thisGameObject.GetComponent<XRGrabInteractable>().selectEntered.AddListener(HeldObject);
         thisGameObject = gameObject;
 
     }
     public void Update()
     {
-        if(snapped == true)
+       if(pot == true && snapped == true)
         {
-            thisGameObject.transform.position = returnSpot.transform.position;
-            thisGameObject.transform.rotation = returnSpot.transform.rotation;
+            thisGameObject.transform.position = potSpot.gameObject.transform.position;
+            thisGameObject.transform.rotation = potSpot.gameObject.transform.rotation;
         }
     }
 
     public void OnCollisionEnter(Collision collision)
     {
-        
-            if (collision.gameObject.tag == "SnapSpot" && collision.gameObject.name == nameCollider)
+
+        if (pot == true && collision.gameObject.name == nameCollider)
+        {
+            returnSpot = potSpot.gameObject;
+            //thisGameObject.GetComponent<Rigidbody>().useGravity = false;
+            //thisGameObject.GetComponent<BoxCollider>().enabled = false;
+            //thisGameObject.GetComponent<Rigidbody>().isKinematic = true;
+            
+            snapped = true;
+        }
+        if (collision.gameObject.tag == "SnapSpot" && collision.gameObject.name == nameCollider)
             {
                 returnSpot = collision.gameObject;
                 thisGameObject.GetComponent<Rigidbody>().useGravity = false;
                 //thisGameObject.GetComponent<BoxCollider>().enabled = false;
-                //thisGameObject.GetComponent<Rigidbody>().isKinematic = true;
+                thisGameObject.GetComponent<Rigidbody>().isKinematic = true;
                 thisGameObject.transform.position = collision.gameObject.transform.position;
                 thisGameObject.transform.rotation = collision.gameObject.transform.rotation;
                 snapped = true;
@@ -52,14 +64,16 @@ public class ReturnBack : MonoBehaviour
     {
         held = true;
         snapped = false;
-        thisGameObject.GetComponent<Rigidbody>().useGravity = true;
-        //thisGameObject.GetComponent<BoxCollider>().enabled = true;
-        thisGameObject.GetComponent<Rigidbody>().isKinematic = false;
+        
 
     }
     public void UnHeld()
     {
         held = false;
+        snapped = false;
+        thisGameObject.GetComponent<Rigidbody>().useGravity = true;
+        //thisGameObject.GetComponent<BoxCollider>().enabled = true;
+        thisGameObject.GetComponent<Rigidbody>().isKinematic = false;
         if(return2Spot == true)
         {
             currentTime = 0;
@@ -76,8 +90,12 @@ public class ReturnBack : MonoBehaviour
             currentTime += Time.deltaTime;
             yield return null;
         }
-        thisGameObject.transform.position = returnSpot.transform.position;
-        thisGameObject.transform.rotation = returnSpot.transform.rotation;
+        if(returnSpot != null)
+        {
+            thisGameObject.transform.position = returnSpot.transform.position;
+            thisGameObject.transform.rotation = returnSpot.transform.rotation;
+        }
+        
         yield return null;
     }
 }
