@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 5009230488851078437}
   - component: {fileID: 3050841278055805518}
   - component: {fileID: 1412706036668262532}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Main Camera
   m_TagString: MainCamera
   m_Icon: {fileID: 0}
@@ -264,7 +264,7 @@ GameObject:
   - component: {fileID: 411782175506741612}
   - component: {fileID: 4734074491217024697}
   - component: {fileID: 6283613275727856296}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Line Visual
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -654,7 +654,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6898908031241534132}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Camera Offset
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -695,7 +695,7 @@ GameObject:
   - component: {fileID: 5891450059109375376}
   - component: {fileID: 4449942811214455820}
   - component: {fileID: 3580122545894025796}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: XR Origin (VR) The Next
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -798,7 +798,7 @@ MonoBehaviour:
     m_InputActionReference: {fileID: -8198699208435500284, guid: c348712bda248c246b8c49b3db54643f, type: 3}
     m_ObjectReferenceObject: {fileID: 0}
     m_ManualValue: {x: 0, y: 0}
-  m_UseGravity: 0
+  m_UseGravity: 1
   m_HeadTransform: {fileID: 0}
   m_LeftControllerTransform: {fileID: 0}
   m_RightControllerTransform: {fileID: 0}
@@ -845,7 +845,7 @@ CharacterController:
     m_Bits: 0
   m_ExcludeLayers:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 64
   m_LayerOverridePriority: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
@@ -916,7 +916,7 @@ GameObject:
   - component: {fileID: 2541756635892269755}
   - component: {fileID: 8567290839994677417}
   - component: {fileID: 3968464676502311387}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Sphere
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1012,7 +1012,7 @@ SphereCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 3
   m_Radius: 0.5
   m_Center: {x: 0, y: 0, z: 0}
@@ -1028,7 +1028,7 @@ GameObject:
   - component: {fileID: 6272715637857370521}
   - component: {fileID: 4730510655630493140}
   - component: {fileID: 9038773000843276313}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Sphere
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1124,7 +1124,7 @@ SphereCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 3
   m_Radius: 0.5
   m_Center: {x: 0, y: 0, z: 0}
@@ -1141,7 +1141,7 @@ GameObject:
   - component: {fileID: 3195994804821904171}
   - component: {fileID: 6904164665341056257}
   - component: {fileID: 1437277288427357010}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Near-Far Interactor
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1307,9 +1307,9 @@ MonoBehaviour:
   m_NearInteractionCaster: {fileID: 6904164665341056257}
   m_NearCasterSortingStrategy: 1
   m_SortNearTargetsAfterTargetFilter: 0
-  m_EnableFarCasting: 1
+  m_EnableFarCasting: 0
   m_FarInteractionCaster: {fileID: 1437277288427357010}
-  m_FarAttachMode: 1
+  m_FarAttachMode: 0
   m_EnableUIInteraction: 1
   m_BlockUIOnInteractableSelection: 1
   m_UIHoverEntered:
@@ -1456,7 +1456,7 @@ MonoBehaviour:
   m_AimTargetObject: {fileID: 0}
   m_RaycastMask:
     serializedVersion: 2
-    m_Bits: 4294967295
+    m_Bits: 439
   m_RaycastTriggerInteraction: 1
   m_RaycastSnapVolumeInteraction: 1
   m_RaycastUIDocumentTriggerInteraction: 1
@@ -1479,7 +1479,7 @@ GameObject:
   - component: {fileID: 6056709951533893573}
   - component: {fileID: 6128504667886289273}
   - component: {fileID: 5734401126440646441}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Near-Far Interactor
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1645,9 +1645,9 @@ MonoBehaviour:
   m_NearInteractionCaster: {fileID: 6128504667886289273}
   m_NearCasterSortingStrategy: 1
   m_SortNearTargetsAfterTargetFilter: 0
-  m_EnableFarCasting: 1
+  m_EnableFarCasting: 0
   m_FarInteractionCaster: {fileID: 5734401126440646441}
-  m_FarAttachMode: 1
+  m_FarAttachMode: 0
   m_EnableUIInteraction: 1
   m_BlockUIOnInteractableSelection: 1
   m_UIHoverEntered:
@@ -1794,7 +1794,7 @@ MonoBehaviour:
   m_AimTargetObject: {fileID: 0}
   m_RaycastMask:
     serializedVersion: 2
-    m_Bits: 4294967295
+    m_Bits: 439
   m_RaycastTriggerInteraction: 1
   m_RaycastSnapVolumeInteraction: 1
   m_RaycastUIDocumentTriggerInteraction: 1
@@ -1814,7 +1814,7 @@ GameObject:
   m_Component:
   - component: {fileID: 628219476417861267}
   - component: {fileID: 4488994243522131581}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Left Hand
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1922,7 +1922,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5247890010424202180}
   - component: {fileID: 5205538524657366982}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Right Hand
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2032,7 +2032,7 @@ GameObject:
   - component: {fileID: 8825810002127204237}
   - component: {fileID: 8947045239135151922}
   - component: {fileID: 8234328578282054196}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Line Visual
   m_TagString: Untagged
   m_Icon: {fileID: 0}

@@ -27,7 +27,7 @@ Transform:
   m_GameObject: {fileID: 10415525456276259}
   serializedVersion: 2
   m_LocalRotation: {x: -0.7071068, y: -0, z: -0, w: 0.7071067}
-  m_LocalPosition: {x: -3.0873482, y: 0, z: 0.06621575}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 11.322443, y: 28.828114, z: 11.22755}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -117,7 +117,7 @@ Transform:
   m_GameObject: {fileID: 732695718814094044}
   serializedVersion: 2
   m_LocalRotation: {x: -0.7071068, y: -0, z: -0, w: 0.7071067}
-  m_LocalPosition: {x: -2.9452598, y: 0, z: 0.13124919}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 3.635476, y: 35.349552, z: 7.6502223}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -205,7 +205,7 @@ Transform:
   m_GameObject: {fileID: 2391467475128107335}
   serializedVersion: 2
   m_LocalRotation: {x: -0.5, y: 0.5, z: -0.5, w: 0.5}
-  m_LocalPosition: {x: -3.909, y: 0, z: 0.091}
+  m_LocalPosition: {x: 0.817, y: 0, z: 0.091}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -238,7 +238,7 @@ Transform:
   m_GameObject: {fileID: 6388077646986891809}
   serializedVersion: 2
   m_LocalRotation: {x: -0.7071068, y: -0, z: -0, w: 0.7071067}
-  m_LocalPosition: {x: -3.0873482, y: 0, z: 0.06621575}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 11.322443, y: 28.828114, z: 11.22755}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -363,7 +363,7 @@ Transform:
   m_GameObject: {fileID: 7504531952826245910}
   serializedVersion: 2
   m_LocalRotation: {x: -0.7071068, y: -0, z: -0, w: 0.7071067}
-  m_LocalPosition: {x: -1.4704373, y: 0, z: 0.13}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 143.0101, y: 32.199497, z: 4.195558}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -438,6 +438,7 @@ GameObject:
   - component: {fileID: 211072256849643179}
   - component: {fileID: 4696687432668251050}
   - component: {fileID: 1203393749689818974}
+  - component: {fileID: 3488226407641992856}
   m_Layer: 0
   m_Name: Knife
   m_TagString: Untagged
@@ -637,5 +638,19 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 5.1959424, y: 1, z: 1}
-  m_Center: {x: -2.4802592, y: 0, z: 0}
+  m_Size: {x: 5.17818, y: 0.063204356, z: 0.71142805}
+  m_Center: {x: 2.4593313, y: 0.008083517, z: 0.07449426}
+--- !u!114 &3488226407641992856
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8691454191263630714}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa335b86e1f221643914efafada970f8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::KnifeScript
+  sliceCooldown: 1
+  minSize: 0
