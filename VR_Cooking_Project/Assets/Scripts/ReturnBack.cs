@@ -9,6 +9,7 @@ using UnityEngine.XR.Interaction.Toolkit.Interactors;
 public class ReturnBack : MonoBehaviour
 {
     public GameObject returnSpot;
+    public GameObject originalSpot;
     public GameObject potSpot;
     public GameObject thisGameObject;
     public bool held = false;
@@ -21,6 +22,11 @@ public class ReturnBack : MonoBehaviour
 
     public void Awake()
     {
+        if (returnSpot == null)
+        {
+            returnSpot = originalSpot;
+        }
+        
         //thisGameObject.GetComponent<XRGrabInteractable>().selectEntered.AddListener(HeldObject);
         thisGameObject = gameObject;
 
@@ -30,7 +36,7 @@ public class ReturnBack : MonoBehaviour
        if(pot == true && snapped == true)
         {
             thisGameObject.transform.position = potSpot.gameObject.transform.position;
-            thisGameObject.transform.rotation = potSpot.gameObject.transform.rotation;
+            thisGameObject.transform.rotation = new Quaternion(potSpot.gameObject.transform.rotation.x, thisGameObject.transform.rotation.y, potSpot.gameObject.transform.rotation.z, potSpot.gameObject.transform.rotation.w);
         }
     }
 
@@ -53,10 +59,15 @@ public class ReturnBack : MonoBehaviour
                 //thisGameObject.GetComponent<BoxCollider>().enabled = false;
                 thisGameObject.GetComponent<Rigidbody>().isKinematic = true;
                 thisGameObject.transform.position = collision.gameObject.transform.position;
-                thisGameObject.transform.rotation = collision.gameObject.transform.rotation;
+                thisGameObject.transform.rotation = new Quaternion(collision.gameObject.transform.rotation.x, thisGameObject.transform.rotation.y, collision.gameObject.transform.rotation.z,collision.gameObject.transform.rotation.w);
                 snapped = true;
                 Debug.Log("Touching");
             }
+        if(collision.gameObject.tag == "Floor")
+        {
+            currentTime = 0;
+            StartCoroutine(TimerForReturning());
+        }
             Debug.Log("Colliding");
         
     }
@@ -74,11 +85,11 @@ public class ReturnBack : MonoBehaviour
         thisGameObject.GetComponent<Rigidbody>().useGravity = true;
         //thisGameObject.GetComponent<BoxCollider>().enabled = true;
         thisGameObject.GetComponent<Rigidbody>().isKinematic = false;
-        if(return2Spot == true)
+        /*if(return2Spot == true)
         {
             currentTime = 0;
             StartCoroutine(TimerForReturning());
-        }
+        }*/
         
         
     }
@@ -93,7 +104,7 @@ public class ReturnBack : MonoBehaviour
         if(returnSpot != null)
         {
             thisGameObject.transform.position = returnSpot.transform.position;
-            thisGameObject.transform.rotation = returnSpot.transform.rotation;
+            thisGameObject.transform.rotation = new Quaternion(returnSpot.gameObject.transform.rotation.x, thisGameObject.transform.rotation.y, returnSpot.gameObject.transform.rotation.z, returnSpot.gameObject.transform.rotation.w);
         }
         
         yield return null;

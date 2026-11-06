@@ -2850,6 +2850,37 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
+--- !u!1 &660567539
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 660567540}
+  m_Layer: 0
+  m_Name: PotOrigin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &660567540
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 660567539}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.55, y: 1.017, z: 0.91041}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!43 &704129740
 Mesh:
   m_ObjectHideFlags: 0
@@ -3120,7 +3151,7 @@ GameObject:
   - component: {fileID: 905236914}
   m_Layer: 0
   m_Name: Floor
-  m_TagString: Untagged
+  m_TagString: Floor
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3264,6 +3295,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ReturnBack
   returnSpot: {fileID: 0}
+  originalSpot: {fileID: 0}
   potSpot: {fileID: 0}
   thisGameObject: {fileID: 1062965607}
   held: 0
@@ -4098,6 +4130,37 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 6cabf54e16191dc4bb11c6198822195c, type: 3}
+--- !u!1 &1374612205
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1374612206}
+  m_Layer: 0
+  m_Name: LidOrigin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1374612206
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1374612205}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.124, y: 1.017, z: 1.317}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1406551196
 GameObject:
   m_ObjectHideFlags: 0
@@ -4984,6 +5047,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8073476329569833600, guid: 31eada014fabdd44988a868a1d5c5c6c, type: 3}
+      propertyPath: originalSpot
+      value: 
+      objectReference: {fileID: 660567539}
+    - target: {fileID: 8073476329569833600, guid: 31eada014fabdd44988a868a1d5c5c6c, type: 3}
+      propertyPath: timeToReturn
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 8981860202079148819, guid: 31eada014fabdd44988a868a1d5c5c6c, type: 3}
       propertyPath: m_InteractionManager
       value: 
@@ -5268,6 +5339,18 @@ PrefabInstance:
       propertyPath: potSpot
       value: 
       objectReference: {fileID: 1209704355}
+    - target: {fileID: 8141949316083904445, guid: cc7a4bc9fe80e76489a3ac420e1edef5, type: 3}
+      propertyPath: return2Spot
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8141949316083904445, guid: cc7a4bc9fe80e76489a3ac420e1edef5, type: 3}
+      propertyPath: originalSpot
+      value: 
+      objectReference: {fileID: 1374612205}
+    - target: {fileID: 8141949316083904445, guid: cc7a4bc9fe80e76489a3ac420e1edef5, type: 3}
+      propertyPath: timeToReturn
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5294,3 +5377,5 @@ SceneRoots:
   - {fileID: 1324856494548539045}
   - {fileID: 8534279487564492446}
   - {fileID: 2082175078645111899}
+  - {fileID: 660567540}
+  - {fileID: 1374612206}
