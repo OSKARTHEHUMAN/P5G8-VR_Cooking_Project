@@ -72,7 +72,8 @@ public class ReturnBack : MonoBehaviour
         }
         if(collision.gameObject.tag == "NotFloor" && thisGameObject.gameObject.tag == "Knife")
         {
-            returnSpot.gameObject.transform.position = new Vector3(collision.gameObject.transform.position.x,collision.gameObject.transform.position.y + raiseOffset,collision.gameObject.transform.position.z);
+            //StartCoroutine(TimerForReturning());
+            //returnSpot.gameObject.transform.position = new Vector3(collision.gameObject.transform.position.x, collision.gameObject.transform.position.y + raiseOffset, collision.gameObject.transform.position.z);//collision.GetContact(0).point.x,collision.GetContact(0).point.y + raiseOffset,collision.GetContact(0).point.z);
         }
             Debug.Log("Colliding");
         
@@ -111,6 +112,11 @@ public class ReturnBack : MonoBehaviour
         {
             thisGameObject.transform.position = new Vector3(returnSpot.gameObject.transform.position.x, returnSpot.gameObject.transform.position.y, returnSpot.gameObject.transform.position.z);//returnSpot.transform.position;
             thisGameObject.transform.rotation = new Quaternion(returnSpot.gameObject.transform.rotation.x, thisGameObject.transform.rotation.y, returnSpot.gameObject.transform.rotation.z, returnSpot.gameObject.transform.rotation.w);
+        }
+        if (thisGameObject.tag == "Knife")
+        {
+            thisGameObject.transform.position = new Vector3(returnSpot.gameObject.transform.position.x, returnSpot.gameObject.transform.position.y, returnSpot.gameObject.transform.position.z);//returnSpot.transform.position;
+            thisGameObject.transform.rotation = new Quaternion(returnSpot.gameObject.transform.rotation.x, returnSpot.transform.rotation.y, returnSpot.gameObject.transform.rotation.z, returnSpot.gameObject.transform.rotation.w);
         }
         
         yield return null;
