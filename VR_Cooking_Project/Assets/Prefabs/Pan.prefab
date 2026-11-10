@@ -31,6 +31,37 @@ Transform:
   m_Children: []
   m_Father: {fileID: 4252799949397721311}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &8715555308979531071
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8868015313799379159}
+  m_Layer: 0
+  m_Name: Offset
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8868015313799379159
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8715555308979531071}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: -0.036, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4252799949397721311}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &4363498176194012980
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -53,15 +84,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 76f1b00be9b67b442b4ca8fbe712960b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 2.0152557
+      value: 1.074329
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 76f1b00be9b67b442b4ca8fbe712960b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.183
+      value: 1.317
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 76f1b00be9b67b442b4ca8fbe712960b, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 1.146
+      value: -0.003394468
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 76f1b00be9b67b442b4ca8fbe712960b, type: 3}
       propertyPath: m_LocalRotation.w
@@ -107,6 +138,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 76f1b00be9b67b442b4ca8fbe712960b, type: 3}
       insertIndex: -1
       addedObject: {fileID: 5659372594180449739}
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 76f1b00be9b67b442b4ca8fbe712960b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8868015313799379159}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 76f1b00be9b67b442b4ca8fbe712960b, type: 3}
       insertIndex: -1
@@ -157,8 +191,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ReturnBack
   returnSpot: {fileID: 0}
+  originalSpot: {fileID: 0}
   potSpot: {fileID: 0}
   thisGameObject: {fileID: 0}
+  thisOffSet: {fileID: 8715555308979531071}
+  raiseOffset: 0.01
   held: 0
   return2Spot: 1
   snapped: 0
