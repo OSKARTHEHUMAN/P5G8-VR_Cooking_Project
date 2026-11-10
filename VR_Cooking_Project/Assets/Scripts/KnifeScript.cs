@@ -1,12 +1,13 @@
-using UnityEngine;
 using Hanzzz.MeshSlicerFree;
 using System.Collections;
+using UnityEngine;
 using UnityEngine.XR.Interaction.Toolkit.Interactables;
+using static UnityEngine.LowLevelPhysics2D.PhysicsShape;
 
 public class KnifeScript : MonoBehaviour
 {
     MeshSlicer meshSlicer = new MeshSlicer();
-    bool canSlice = true;
+    public bool canSlice = true;
     public float sliceCooldown;
     public float minSize;
 
@@ -15,10 +16,16 @@ public class KnifeScript : MonoBehaviour
         // Check if the collision should allow cutting
         if (collision.gameObject.tag == "Cuttable" && canSlice)
         {
+
+
             canSlice = false; // Makes sure you can't cut multiple times in short succession
             collision.gameObject.SetActive(false); // Deactivates the hit gameobject
             Vector3 contactPoint = collision.GetContact(0).point; // Gets the first point of contact between collisions
             (GameObject, GameObject) newMeshes = meshSlicer.Slice(collision.gameObject, (contactPoint - transform.right - transform.forward, contactPoint - transform.right + transform.forward, contactPoint + transform.right - transform.forward), null); // Slices the gameobject into two
+
+            Vector3 localContactPoint = transform.InverseTransformPoint(contactPoint);
+
+
             if (newMeshes.Item1 != null) // Makes sure the plane intersected the gameobject
             {
                 Destroy(collision.gameObject); // Old object is no longer needed
@@ -56,13 +63,20 @@ public class KnifeScript : MonoBehaviour
                 collision.gameObject.SetActive(true); // No new objects were made so the old one becomes visible again
             }
 
-            StartCoroutine(WaitToSlice()); // Start a cooldown
+            StartCoroutine(WaitToSlice(contactPoint, localContactPoint)); // Start a cooldown
         }
     }
 
-    IEnumerator WaitToSlice() // Slice cooldown coroutine
+    IEnumerator WaitToSlice(Vector3 globalContact,Vector3 localContact) // Slice cooldown coroutine
     {
+
         yield return new WaitForSeconds(sliceCooldown);
+        while (transform.TransformPoint(localContact).y < globalContact.y)
+        {
+            yield return null;
+        }
+        Debug.Log("Knive active");
+
         canSlice = true;
     } 
 }

@@ -4814,6 +4814,18 @@ PrefabInstance:
       value: XR Origin (VR) The Next
       objectReference: {fileID: 0}
     - target: {fileID: 4348545791714257283, guid: 6cabf54e16191dc4bb11c6198822195c, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 4348545791714257283, guid: 6cabf54e16191dc4bb11c6198822195c, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4348545791714257283, guid: 6cabf54e16191dc4bb11c6198822195c, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 4348545791714257283, guid: 6cabf54e16191dc4bb11c6198822195c, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.709
       objectReference: {fileID: 0}
@@ -4851,6 +4863,14 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4348545791714257283, guid: 6cabf54e16191dc4bb11c6198822195c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4348545791714257283, guid: 6cabf54e16191dc4bb11c6198822195c, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4449942811214455820, guid: 6cabf54e16191dc4bb11c6198822195c, type: 3}
+      propertyPath: m_Radius
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4664808550123694612, guid: 6cabf54e16191dc4bb11c6198822195c, type: 3}
