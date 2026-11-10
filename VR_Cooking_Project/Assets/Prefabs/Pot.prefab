@@ -38,6 +38,7 @@ Transform:
   - {fileID: 3599895438021461366}
   - {fileID: 1580915455718157233}
   - {fileID: 3870027216185092544}
+  - {fileID: 8289657942271865512}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!65 &8234375179774411906
@@ -85,9 +86,9 @@ Rigidbody:
   m_ImplicitTensor: 1
   m_UseGravity: 1
   m_IsKinematic: 0
-  m_Interpolate: 0
+  m_Interpolate: 1
   m_Constraints: 0
-  m_CollisionDetection: 0
+  m_CollisionDetection: 2
 --- !u!114 &3214039847426214515
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -254,13 +255,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ReturnBack
   returnSpot: {fileID: 0}
+  originalSpot: {fileID: 0}
   potSpot: {fileID: 0}
   thisGameObject: {fileID: 0}
+  thisOffSet: {fileID: 2319593793717525679}
+  raiseOffSet: -0.07
   held: 0
   return2Spot: 1
   snapped: 0
   pot: 0
-  timeToReturn: 10
+  timeToReturn: 2
   currentTime: 0
   nameCollider: SnapSpotPot
 --- !u!1 &458877791660207715
@@ -316,6 +320,37 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.854798, y: 0.26231855, z: 1.7376304}
   m_Center: {x: 0.025178026, y: -0.10893145, z: 0.02366599}
+--- !u!1 &2319593793717525679
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8289657942271865512}
+  m_Layer: 0
+  m_Name: OffSet
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8289657942271865512
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2319593793717525679}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2536991893570061330}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &3141119449606571359
 GameObject:
   m_ObjectHideFlags: 0
@@ -594,8 +629,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ReturnBack
   returnSpot: {fileID: 0}
+  originalSpot: {fileID: 0}
   potSpot: {fileID: 0}
   thisGameObject: {fileID: 0}
+  thisOffSet: {fileID: 0}
+  raiseOffSet: 0
   held: 0
   return2Spot: 1
   snapped: 0

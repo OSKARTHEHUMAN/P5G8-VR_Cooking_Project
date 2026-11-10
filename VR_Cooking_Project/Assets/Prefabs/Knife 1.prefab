@@ -140,7 +140,7 @@ GameObject:
   - component: {fileID: 801661896254033770}
   m_Layer: 0
   m_Name: Knife 1
-  m_TagString: Untagged
+  m_TagString: Knife
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -376,8 +376,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   returnSpot: {fileID: 0}
+  originalSpot: {fileID: 0}
   potSpot: {fileID: 0}
   thisGameObject: {fileID: 6519770913716464892}
+  thisOffSet: {fileID: 0}
+  raiseOffSet: 0
   held: 0
   return2Spot: 1
   snapped: 0

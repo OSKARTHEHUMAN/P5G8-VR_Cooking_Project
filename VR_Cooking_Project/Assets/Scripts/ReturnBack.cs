@@ -13,7 +13,7 @@ public class ReturnBack : MonoBehaviour
     public GameObject potSpot;
     public GameObject thisGameObject;
     public GameObject thisOffSet;
-    public float raiseOffset;
+    public float raiseOffSet;
     public bool held = false;
     public bool return2Spot = true;
     public bool snapped = false;
@@ -60,7 +60,7 @@ public class ReturnBack : MonoBehaviour
                 thisGameObject.GetComponent<Rigidbody>().useGravity = false;
                 //thisGameObject.GetComponent<BoxCollider>().enabled = false;
                 thisGameObject.GetComponent<Rigidbody>().isKinematic = true;
-                thisGameObject.transform.position = new Vector3(collision.gameObject.transform.position.x,thisOffSet.gameObject.transform.position.y,collision.gameObject.transform.position.z);//collision.gameObject.transform.position;
+                thisGameObject.transform.position = new Vector3(collision.gameObject.transform.position.x,collision.gameObject.transform.position.y + raiseOffSet,collision.gameObject.transform.position.z);//collision.gameObject.transform.position;
                 thisGameObject.transform.rotation = new Quaternion(collision.gameObject.transform.rotation.x, thisGameObject.transform.rotation.y, collision.gameObject.transform.rotation.z,collision.gameObject.transform.rotation.w);
                 snapped = true;
                 Debug.Log("Touching");
