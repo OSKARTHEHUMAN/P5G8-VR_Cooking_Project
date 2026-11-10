@@ -31,9 +31,10 @@ public class KnifeScript : MonoBehaviour
                 Destroy(collision.gameObject); // Old object is no longer needed
                 newMeshes.Item1.GetComponent<MeshCollider>().sharedMesh = newMeshes.Item1.GetComponent<MeshFilter>().sharedMesh; // Updates mesh colliders
                 newMeshes.Item2.GetComponent<MeshCollider>().sharedMesh = newMeshes.Item2.GetComponent<MeshFilter>().sharedMesh;
-                newMeshes.Item1.SetActive(true); // New objects are now visible
-                newMeshes.Item2.SetActive(true);
+                Quaternion originalRot1 = newMeshes.Item1.transform.rotation; // TEST
+                newMeshes.Item1.transform.rotation = Quaternion.identity; // TEST
                 Vector3 boundsSize1 = newMeshes.Item1.GetComponent<MeshFilter>().mesh.bounds.size; // Find bound sizes
+                newMeshes.Item1.transform.rotation = originalRot1; // TEST
                 Vector3 scale1 = newMeshes.Item1.transform.localScale; // Find scale
                 Debug.Log(boundsSize1.x * scale1.x + " " + boundsSize1.y * scale1.y + " " + boundsSize1.z * scale1.z);
                 if (boundsSize1.x * scale1.x < minSize || boundsSize1.y * scale1.y < minSize || boundsSize1.z * scale1.z < minSize) // Check if new object is too small to cut again
@@ -42,8 +43,11 @@ public class KnifeScript : MonoBehaviour
                     Destroy(newMeshes.Item1.GetComponent<Rigidbody>());
                     Destroy(newMeshes.Item1.GetComponent<MeshCollider>());
                 }
+                Quaternion originalRot2 = newMeshes.Item1.transform.rotation; // TEST
+                newMeshes.Item2.transform.rotation = Quaternion.identity; // TEST
                 Vector3 boundsSize2 = newMeshes.Item2.GetComponent<MeshFilter>().mesh.bounds.size;
-                Vector3 scale2 = newMeshes.Item1.transform.localScale;
+                newMeshes.Item2.transform.rotation = originalRot2; // TEST
+                Vector3 scale2 = newMeshes.Item2.transform.localScale;
                 Debug.Log(boundsSize2.x * scale2.x + " " + boundsSize2.y * scale2.y + " " + boundsSize2.z * scale2.z);
                 if (boundsSize2.x * scale2.x < minSize || boundsSize2.y * scale2.y < minSize || boundsSize2.z * scale2.z < minSize)
                 {
@@ -51,6 +55,8 @@ public class KnifeScript : MonoBehaviour
                     Destroy(newMeshes.Item2.GetComponent<Rigidbody>());
                     Destroy(newMeshes.Item2.GetComponent<MeshCollider>());
                 }
+                newMeshes.Item1.SetActive(true); // New objects are now visible
+                newMeshes.Item2.SetActive(true); // MAYBE MOVE BACK UP AFTER TEST
             }
             else
             {
