@@ -61,7 +61,7 @@ public class ReturnBack : MonoBehaviour
                 //thisGameObject.GetComponent<BoxCollider>().enabled = false;
                 thisGameObject.GetComponent<Rigidbody>().isKinematic = true;
                 thisGameObject.transform.position = new Vector3(collision.gameObject.transform.position.x,thisOffSet.gameObject.transform.position.y,collision.gameObject.transform.position.z);//collision.gameObject.transform.position;
-            thisGameObject.transform.rotation = new Quaternion(collision.gameObject.transform.rotation.x, thisGameObject.transform.rotation.y, collision.gameObject.transform.rotation.z,collision.gameObject.transform.rotation.w);
+                thisGameObject.transform.rotation = new Quaternion(collision.gameObject.transform.rotation.x, thisGameObject.transform.rotation.y, collision.gameObject.transform.rotation.z,collision.gameObject.transform.rotation.w);
                 snapped = true;
                 Debug.Log("Touching");
             }
@@ -69,6 +69,10 @@ public class ReturnBack : MonoBehaviour
         {
             currentTime = 0;
             StartCoroutine(TimerForReturning());
+        }
+        if(collision.gameObject.tag == "NotFloor" && thisGameObject.gameObject.tag == "Knife")
+        {
+            returnSpot.gameObject.transform.position = new Vector3(collision.gameObject.transform.position.x,collision.gameObject.transform.position.y + raiseOffset,collision.gameObject.transform.position.z);
         }
             Debug.Log("Colliding");
         
@@ -105,7 +109,7 @@ public class ReturnBack : MonoBehaviour
         }
         if(returnSpot != null)
         {
-            thisGameObject.transform.position = new Vector3(returnSpot.gameObject.transform.position.x, thisOffSet.gameObject.transform.position.y, returnSpot.gameObject.transform.position.z);//returnSpot.transform.position;
+            thisGameObject.transform.position = new Vector3(returnSpot.gameObject.transform.position.x, returnSpot.gameObject.transform.position.y, returnSpot.gameObject.transform.position.z);//returnSpot.transform.position;
             thisGameObject.transform.rotation = new Quaternion(returnSpot.gameObject.transform.rotation.x, thisGameObject.transform.rotation.y, returnSpot.gameObject.transform.rotation.z, returnSpot.gameObject.transform.rotation.w);
         }
         
