@@ -32,8 +32,11 @@ public class Pan : MonoBehaviour, iHeatable
             fry.Fry(fryAmount*Time.fixedDeltaTime);
         }
 
-        fryAmount -= coolOffAmount * Time.fixedDeltaTime;
-
+        if (fryAmount > 0)
+        {
+            fryAmount -= coolOffAmount * Time.fixedDeltaTime;
+            if (fryAmount < 0) fryAmount = 0f;
+        }
     }
 
     public void Heat (float amount, float max)
