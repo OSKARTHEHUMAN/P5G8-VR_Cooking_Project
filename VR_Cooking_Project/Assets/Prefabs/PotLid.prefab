@@ -251,13 +251,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ReturnBack
   returnSpot: {fileID: 0}
+  originalSpot: {fileID: 0}
   potSpot: {fileID: 0}
   thisGameObject: {fileID: 0}
+  thisOffSet: {fileID: 0}
+  raiseOffSet: 0
   held: 0
-  return2Spot: 0
+  return2Spot: 1
   snapped: 0
   pot: 1
-  timeToReturn: 0
+  timeToReturn: 1
   currentTime: 0
   nameCollider: Pot
 --- !u!1 &2459021441893204799
