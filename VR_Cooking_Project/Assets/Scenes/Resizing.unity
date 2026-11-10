@@ -3737,8 +3737,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aa335b86e1f221643914efafada970f8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KnifeScript
+  canSlice: 1
   sliceCooldown: 1
   minSize: 0.03
+  retryDistanceModifier: 0.001
 --- !u!1001 &1130956238
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4785,6 +4787,10 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4212004317488092265, guid: 6cabf54e16191dc4bb11c6198822195c, type: 3}
+      propertyPath: m_UseGravity
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4348545791714257283, guid: 6cabf54e16191dc4bb11c6198822195c, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.709
@@ -4823,6 +4829,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4348545791714257283, guid: 6cabf54e16191dc4bb11c6198822195c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4449942811214455820, guid: 6cabf54e16191dc4bb11c6198822195c, type: 3}
+      propertyPath: m_Radius
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4449942811214455820, guid: 6cabf54e16191dc4bb11c6198822195c, type: 3}
@@ -5580,15 +5590,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 415798770365595810, guid: 1f77bf8f8a2344748bf37cdf97030479, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -1.246
+      value: -0.596
       objectReference: {fileID: 0}
     - target: {fileID: 415798770365595810, guid: 1f77bf8f8a2344748bf37cdf97030479, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.076
+      value: 1.0755568
       objectReference: {fileID: 0}
     - target: {fileID: 415798770365595810, guid: 1f77bf8f8a2344748bf37cdf97030479, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -2.002
+      value: 1.9042
       objectReference: {fileID: 0}
     - target: {fileID: 415798770365595810, guid: 1f77bf8f8a2344748bf37cdf97030479, type: 3}
       propertyPath: m_LocalRotation.w
