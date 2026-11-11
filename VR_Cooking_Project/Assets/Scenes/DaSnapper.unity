@@ -295,7 +295,7 @@ GameObject:
   - component: {fileID: 43070171}
   m_Layer: 0
   m_Name: Middle counter
-  m_TagString: Untagged
+  m_TagString: NotFloor
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1788,7 +1788,7 @@ GameObject:
   - component: {fileID: 209624037}
   m_Layer: 0
   m_Name: Left counter
-  m_TagString: Untagged
+  m_TagString: NotFloor
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -2263,7 +2263,7 @@ GameObject:
   - component: {fileID: 394597686}
   m_Layer: 0
   m_Name: Right counter
-  m_TagString: Untagged
+  m_TagString: NotFloor
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
