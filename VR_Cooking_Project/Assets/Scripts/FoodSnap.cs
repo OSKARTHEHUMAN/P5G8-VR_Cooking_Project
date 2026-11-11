@@ -6,6 +6,7 @@ public class FoodSnap : MonoBehaviour
     [SerializeField] GameObject foodContainer;
     [SerializeField] Vector3 boxCastSize;
     [SerializeField] LayerMask foodLayer;
+    float tippingAngle = 70f;
     List<GameObject> touchingFood = new List<GameObject>();
     bool isHeld;
     
@@ -13,6 +14,8 @@ public class FoodSnap : MonoBehaviour
     void OnCollisionEnter(Collision collision)
     {
         if (!isHeld) return;
+        if (Vector3.Angle(Vector3.up, transform.up) > tippingAngle) return;
+        if (transform.InverseTransformPoint(collision.transform.position).y < 0) return;
         if (collision.gameObject.tag=="Cuttable")
         {
             touchingFood.Add(collision.gameObject);
@@ -47,7 +50,8 @@ public class FoodSnap : MonoBehaviour
     {
         if (isHeld)
         {
-            if (Quaternion.Angle(Quaternion.Euler(Vector3.up), transform.rotation) > 70)
+
+            if (Vector3.Angle(Vector3.up,transform.up) > tippingAngle)
             {
                 foreach (GameObject food in touchingFood)
                 {
@@ -74,7 +78,9 @@ public class FoodSnap : MonoBehaviour
         touchingFood.Clear();
 
         Vector3 boxCastScaledSize = new Vector3(boxCastSize.x * transform.localScale.x / 2, boxCastSize.y * transform.localScale.y / 2, boxCastSize.z * transform.localScale.z / 2);
-        Collider[] colliderHits = Physics.OverlapBox(transform.position, boxCastScaledSize, transform.rotation, foodLayer);
+        Vector3 boxCenter = transform.position + transform.up * boxCastScaledSize.y;
+
+        Collider[] colliderHits = Physics.OverlapBox(boxCenter, boxCastScaledSize, transform.rotation, foodLayer);
         foreach (Collider colliderHit in colliderHits)
         {
             if (colliderHit.tag == "Cuttable")
