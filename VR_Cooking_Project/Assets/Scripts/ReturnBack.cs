@@ -41,7 +41,6 @@ public class ReturnBack : MonoBehaviour
             thisGameObject.transform.rotation = new Quaternion(potSpot.gameObject.transform.rotation.x, thisGameObject.transform.rotation.y, potSpot.gameObject.transform.rotation.z, potSpot.gameObject.transform.rotation.w);
         }
     }
-
     public void OnCollisionEnter(Collision collision)
     {
 
@@ -55,16 +54,24 @@ public class ReturnBack : MonoBehaviour
             snapped = true;
         }
         if (collision.gameObject.tag == "SnapSpot" && collision.gameObject.name == nameCollider)
+        {
+            returnSpot = collision.gameObject;
+            thisGameObject.GetComponent<Rigidbody>().useGravity = false;
+            //thisGameObject.GetComponent<BoxCollider>().enabled = false;
+            thisGameObject.GetComponent<Rigidbody>().isKinematic = true;
+            thisGameObject.transform.position = new Vector3(collision.gameObject.transform.position.x,collision.gameObject.transform.position.y + raiseOffSet,collision.gameObject.transform.position.z);//collision.gameObject.transform.position;
+            thisGameObject.transform.rotation = new Quaternion(collision.gameObject.transform.rotation.x, thisGameObject.transform.rotation.y, collision.gameObject.transform.rotation.z,collision.gameObject.transform.rotation.w);
+            snapped = true;
+            Debug.Log("Touching");
+            /*
+            Stove stove = collision.gameObject.GetComponent<Stove>();
+            iHeatable heatable = gameObject.GetComponent<iHeatable>();
+            if (stove != null && heatable != null)
             {
-                returnSpot = collision.gameObject;
-                thisGameObject.GetComponent<Rigidbody>().useGravity = false;
-                //thisGameObject.GetComponent<BoxCollider>().enabled = false;
-                thisGameObject.GetComponent<Rigidbody>().isKinematic = true;
-                thisGameObject.transform.position = new Vector3(collision.gameObject.transform.position.x,collision.gameObject.transform.position.y + raiseOffSet,collision.gameObject.transform.position.z);//collision.gameObject.transform.position;
-                thisGameObject.transform.rotation = new Quaternion(collision.gameObject.transform.rotation.x, thisGameObject.transform.rotation.y, collision.gameObject.transform.rotation.z,collision.gameObject.transform.rotation.w);
-                snapped = true;
-                Debug.Log("Touching");
-            }
+                stove.SnapHeat(heatable);
+            }*/
+
+        }
         if(collision.gameObject.tag == "Floor")
         {
             currentTime = 0;

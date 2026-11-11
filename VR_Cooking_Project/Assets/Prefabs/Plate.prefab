@@ -31,6 +31,37 @@ Transform:
   m_Children: []
   m_Father: {fileID: 8645702101048307581}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &8568059714861665108
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4027152202021580345}
+  m_Layer: 0
+  m_Name: FoodContainer
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4027152202021580345
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8568059714861665108}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 8645702101048307581}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &8102271757985532054
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -119,6 +150,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 5794587a94f5e9744b1b30e393278581, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2608807477896497685}
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 5794587a94f5e9744b1b30e393278581, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4027152202021580345}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5794587a94f5e9744b1b30e393278581, type: 3}
       insertIndex: -1
@@ -129,6 +163,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5794587a94f5e9744b1b30e393278581, type: 3}
       insertIndex: -1
       addedObject: {fileID: 6517683702690787938}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5794587a94f5e9744b1b30e393278581, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 715802943977832779}
   m_SourcePrefab: {fileID: 100100000, guid: 5794587a94f5e9744b1b30e393278581, type: 3}
 --- !u!4 &556814766813208176 stripped
 Transform:
@@ -240,10 +277,34 @@ MonoBehaviour:
       m_Calls: []
   m_SelectEntered:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 715802943977832779}
+        m_TargetAssemblyTypeName: FoodSnap, Assembly-CSharp
+        m_MethodName: OnHeld
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   m_SelectExited:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 715802943977832779}
+        m_TargetAssemblyTypeName: FoodSnap, Assembly-CSharp
+        m_MethodName: OnReleased
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   m_FirstFocusEntered:
     m_PersistentCalls:
       m_Calls: []
@@ -322,3 +383,20 @@ MonoBehaviour:
   m_LimitAngularVelocity: 0
   m_MaxLinearVelocityDelta: 10
   m_MaxAngularVelocityDelta: 20
+--- !u!114 &715802943977832779
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8984792228298061255}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6d7e378f581e124d9b578221562d6a1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FoodSnap
+  foodContainer: {fileID: 8568059714861665108}
+  boxCastSize: {x: 1.907389, y: 0.4, z: 1.871341}
+  foodLayer:
+    serializedVersion: 2
+    m_Bits: 1

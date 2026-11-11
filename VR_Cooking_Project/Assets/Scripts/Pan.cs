@@ -17,6 +17,7 @@ public class Pan : MonoBehaviour, iHeatable
 
 
     }
+
     void OnCollisionExit(Collision collision)
     {
         iFryable fry = collision.gameObject.GetComponent<iFryable>();
