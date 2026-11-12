@@ -77,6 +77,7 @@ public class ReturnBack : MonoBehaviour
         {
             if (canReturn)
             {
+                canReturn = false;
                 currentTime = 0;
                 StartCoroutine(TimerForReturning());
             }
@@ -115,7 +116,7 @@ public class ReturnBack : MonoBehaviour
     }
     public IEnumerator TimerForReturning()
     {
-        canReturn = false;
+  
         
             while (currentTime < timeToReturn)
             {
