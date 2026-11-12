@@ -1,5 +1,36 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3828033409151952970
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 156627131508937597}
+  m_Layer: 0
+  m_Name: FoodContainer
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &156627131508937597
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3828033409151952970}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 8645702101048307581}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &6058319362425797230
 GameObject:
   m_ObjectHideFlags: 0
@@ -153,6 +184,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 5794587a94f5e9744b1b30e393278581, type: 3}
       insertIndex: -1
       addedObject: {fileID: 4027152202021580345}
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 5794587a94f5e9744b1b30e393278581, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 156627131508937597}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5794587a94f5e9744b1b30e393278581, type: 3}
       insertIndex: -1
@@ -278,7 +312,7 @@ MonoBehaviour:
   m_SelectEntered:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 715802943977832779}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: FoodSnap, Assembly-CSharp
         m_MethodName: OnHeld
         m_Mode: 1
@@ -293,7 +327,7 @@ MonoBehaviour:
   m_SelectExited:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 715802943977832779}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: FoodSnap, Assembly-CSharp
         m_MethodName: OnReleased
         m_Mode: 1
@@ -396,7 +430,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FoodSnap
   foodContainer: {fileID: 8568059714861665108}
-  boxCastSize: {x: 1.907389, y: 0.4, z: 1.871341}
+  boxCastSize: {x: 1.8, y: 0.4, z: 1.8}
   foodLayer:
     serializedVersion: 2
     m_Bits: 1
