@@ -7551,6 +7551,22 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 150143043}
     - target: {fileID: 6517683702690787938, guid: d084768aca1e81a4e93ecb7296b73120, type: 3}
+      propertyPath: m_SelectExited.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6517683702690787938, guid: d084768aca1e81a4e93ecb7296b73120, type: 3}
+      propertyPath: m_SelectEntered.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6517683702690787938, guid: d084768aca1e81a4e93ecb7296b73120, type: 3}
+      propertyPath: m_SelectExited.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6517683702690787938, guid: d084768aca1e81a4e93ecb7296b73120, type: 3}
+      propertyPath: m_SelectEntered.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6517683702690787938, guid: d084768aca1e81a4e93ecb7296b73120, type: 3}
       propertyPath: m_SelectExited.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 30808472}
@@ -7558,6 +7574,38 @@ PrefabInstance:
       propertyPath: m_SelectEntered.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 30808472}
+    - target: {fileID: 6517683702690787938, guid: d084768aca1e81a4e93ecb7296b73120, type: 3}
+      propertyPath: m_SelectExited.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6517683702690787938, guid: d084768aca1e81a4e93ecb7296b73120, type: 3}
+      propertyPath: m_SelectEntered.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6517683702690787938, guid: d084768aca1e81a4e93ecb7296b73120, type: 3}
+      propertyPath: m_SelectExited.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: OnReleased
+      objectReference: {fileID: 0}
+    - target: {fileID: 6517683702690787938, guid: d084768aca1e81a4e93ecb7296b73120, type: 3}
+      propertyPath: m_SelectEntered.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: OnHeld
+      objectReference: {fileID: 0}
+    - target: {fileID: 6517683702690787938, guid: d084768aca1e81a4e93ecb7296b73120, type: 3}
+      propertyPath: m_SelectExited.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: FoodSnap, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 6517683702690787938, guid: d084768aca1e81a4e93ecb7296b73120, type: 3}
+      propertyPath: m_SelectEntered.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: FoodSnap, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 6517683702690787938, guid: d084768aca1e81a4e93ecb7296b73120, type: 3}
+      propertyPath: m_SelectExited.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 6517683702690787938, guid: d084768aca1e81a4e93ecb7296b73120, type: 3}
+      propertyPath: m_SelectEntered.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 8645702101048307581, guid: d084768aca1e81a4e93ecb7296b73120, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.5458278
