@@ -77,8 +77,9 @@ public class ReturnBack : MonoBehaviour
             currentTime = 0;
             StartCoroutine(TimerForReturning());
         }
-        if(collision.gameObject.tag == "NotFloor" && thisGameObject.gameObject.tag == "Knife")
+        if(collision.gameObject.tag == "NotFloor")
         {
+            returnSpot = originalSpot;
             //StartCoroutine(TimerForReturning());
             //returnSpot.gameObject.transform.position = new Vector3(collision.gameObject.transform.position.x, collision.gameObject.transform.position.y + raiseOffset, collision.gameObject.transform.position.z);//collision.GetContact(0).point.x,collision.GetContact(0).point.y + raiseOffset,collision.GetContact(0).point.z);
         }
