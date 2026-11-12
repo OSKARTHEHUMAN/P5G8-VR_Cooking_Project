@@ -77,6 +77,7 @@ public class ReturnBack : MonoBehaviour
         {
             if (canReturn)
             {
+                canReturn = false;
                 currentTime = 0;
                 StartCoroutine(TimerForReturning());
             }
@@ -115,7 +116,7 @@ public class ReturnBack : MonoBehaviour
     }
     public IEnumerator TimerForReturning()
     {
-        canReturn = false;
+  
         
             while (currentTime < timeToReturn)
             {
@@ -124,7 +125,7 @@ public class ReturnBack : MonoBehaviour
             }
             if (returnSpot != null)
             {
-                thisGameObject.transform.position = new Vector3(returnSpot.gameObject.transform.position.x, returnSpot.gameObject.transform.position.y, returnSpot.gameObject.transform.position.z);//returnSpot.transform.position;
+                thisGameObject.transform.position = new Vector3(returnSpot.gameObject.transform.position.x, returnSpot.gameObject.transform.position.y + raiseOffSet, returnSpot.gameObject.transform.position.z);//returnSpot.transform.position;
                 thisGameObject.transform.rotation = new Quaternion(returnSpot.gameObject.transform.rotation.x, thisGameObject.transform.rotation.y, returnSpot.gameObject.transform.rotation.z, returnSpot.gameObject.transform.rotation.w);
             }
             if (thisGameObject.tag == "Knife")
