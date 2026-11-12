@@ -6,7 +6,7 @@ public class FoodSnap : MonoBehaviour
     [SerializeField] GameObject foodContainer;
     [SerializeField] Vector3 boxCastSize;
     [SerializeField] LayerMask foodLayer;
-    float tippingAngle = 70f;
+    float tippingAngle = 55f;
     List<GameObject> touchingFood = new List<GameObject>();
     bool isHeld;
     

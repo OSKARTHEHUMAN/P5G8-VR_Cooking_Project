@@ -439,6 +439,7 @@ GameObject:
   - component: {fileID: 4696687432668251050}
   - component: {fileID: 1203393749689818974}
   - component: {fileID: 2206593640386372111}
+  - component: {fileID: 5238284471214128382}
   m_Layer: 0
   m_Name: Knife
   m_TagString: Untagged
@@ -537,10 +538,34 @@ MonoBehaviour:
       m_Calls: []
   m_SelectEntered:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 5238284471214128382}
+        m_TargetAssemblyTypeName: ReturnBack, Assembly-CSharp
+        m_MethodName: HeldObject
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   m_SelectExited:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 5238284471214128382}
+        m_TargetAssemblyTypeName: ReturnBack, Assembly-CSharp
+        m_MethodName: UnHeld
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   m_FirstFocusEntered:
     m_PersistentCalls:
       m_Calls: []
@@ -652,5 +677,32 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aa335b86e1f221643914efafada970f8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KnifeScript
-  sliceCooldown: 1
-  minSize: 0.03
+  canSlice: 1
+  sliceCooldown: 0
+  minSize: 0.018
+  retryDistanceModifier: 0.01
+--- !u!114 &5238284471214128382
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8691454191263630714}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: deb10f8e55d0b40469542ec97e0ccce8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ReturnBack
+  returnSpot: {fileID: 0}
+  originalSpot: {fileID: 0}
+  potSpot: {fileID: 0}
+  thisGameObject: {fileID: 0}
+  thisOffSet: {fileID: 0}
+  raiseOffSet: 0
+  held: 0
+  return2Spot: 1
+  snapped: 0
+  pot: 0
+  timeToReturn: 0.3
+  currentTime: 0
+  nameCollider: 

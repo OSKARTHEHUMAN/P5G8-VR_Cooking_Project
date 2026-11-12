@@ -396,7 +396,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FoodSnap
   foodContainer: {fileID: 8568059714861665108}
-  boxCastSize: {x: 1.907389, y: 0.4, z: 1.871341}
+  boxCastSize: {x: 1.8, y: 0.4, z: 1.8}
   foodLayer:
     serializedVersion: 2
     m_Bits: 1
