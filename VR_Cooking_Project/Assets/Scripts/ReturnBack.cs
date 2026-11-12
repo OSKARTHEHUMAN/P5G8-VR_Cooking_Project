@@ -21,6 +21,7 @@ public class ReturnBack : MonoBehaviour
     public float timeToReturn;
     public float currentTime;
     public string nameCollider;
+    public bool isReturning = false;
 
     public void Awake()
     {
@@ -110,8 +111,9 @@ public class ReturnBack : MonoBehaviour
     }
     public IEnumerator TimerForReturning()
     {
-        
-        while (currentTime < timeToReturn)
+        if(isReturning == true)
+        {
+            while (currentTime < timeToReturn)
         {
             currentTime += Time.deltaTime;
             yield return null;
@@ -126,6 +128,9 @@ public class ReturnBack : MonoBehaviour
             thisGameObject.transform.position = new Vector3(returnSpot.gameObject.transform.position.x, returnSpot.gameObject.transform.position.y, returnSpot.gameObject.transform.position.z);//returnSpot.transform.position;
             thisGameObject.transform.rotation = new Quaternion(returnSpot.gameObject.transform.rotation.x, returnSpot.transform.rotation.y, returnSpot.gameObject.transform.rotation.z, returnSpot.gameObject.transform.rotation.w);
         }
+
+        }
+       
         
         yield return null;
     }
