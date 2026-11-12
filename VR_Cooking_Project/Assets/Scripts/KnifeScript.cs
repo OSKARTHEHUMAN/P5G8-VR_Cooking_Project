@@ -11,6 +11,7 @@ public class KnifeScript : MonoBehaviour
     public float minSize;
     public float retryDistanceModifier;
     int retryAttemps;
+    int cuts;
 
     private void OnCollisionEnter(Collision collision)
     {
@@ -47,6 +48,7 @@ public class KnifeScript : MonoBehaviour
                             {
                                 Destroy(newMeshes.Item1); // Remove old gameobjects
                                 Destroy(newMeshes.Item2);
+                                //collision.gameObject.tag = "Untagged"; // Remove tag so gameobject can no longer be cut
                                 Destroy(collision.gameObject.GetComponent<XRGrabInteractable>()); // Remove physics components since object is too small
                                 Destroy(collision.gameObject.GetComponent<Rigidbody>());
                                 Destroy(collision.gameObject.GetComponent<MeshCollider>());
@@ -61,7 +63,7 @@ public class KnifeScript : MonoBehaviour
                             {
                                 retryDirection = -retryDirection; // Turns the direction around
                                 newMeshes = meshSlicer.Slice(collision.gameObject, (contactPoint - transform.right - transform.forward + retryDirection * retryDistanceModifier, contactPoint - transform.right + transform.forward + retryDirection * retryDistanceModifier, contactPoint + transform.right - transform.forward + retryDirection * retryDistanceModifier), null);
-                                if (newMeshes.Item1 == null) // Check if the slice still misees
+                                if (newMeshes.Item1 == null) // Check if the slice still misses
                                 {
                                     continueChecking = false;// No reason to check more
                                     collision.gameObject.SetActive(true);// Reactivate original object
@@ -84,6 +86,7 @@ public class KnifeScript : MonoBehaviour
                     {
                         Destroy(newMeshes.Item1);
                         Destroy(newMeshes.Item2);
+                        //collision.gameObject.tag = "Untagged";// Remove tag so gameobject can no longer be cut
                         Destroy(collision.gameObject.GetComponent<XRGrabInteractable>());
                         Destroy(collision.gameObject.GetComponent<Rigidbody>());
                         Destroy(collision.gameObject.GetComponent<MeshCollider>());
@@ -116,6 +119,7 @@ public class KnifeScript : MonoBehaviour
                                 {
                                     Destroy(newMeshes.Item2);
                                     Destroy(newMeshes.Item1);
+                                    collision.gameObject.tag = "Untagged";// Remove tag so gameobject can no longer be cut
                                     Destroy(collision.gameObject.GetComponent<XRGrabInteractable>());
                                     Destroy(collision.gameObject.GetComponent<Rigidbody>());
                                     Destroy(collision.gameObject.GetComponent<MeshCollider>());
@@ -135,6 +139,7 @@ public class KnifeScript : MonoBehaviour
                         {
                             Destroy(newMeshes.Item2);
                             Destroy(newMeshes.Item1);
+                            //collision.gameObject.tag = "Untagged";// Remove tag so gameobject can no longer be cut
                             Destroy(collision.gameObject.GetComponent<XRGrabInteractable>());
                             Destroy(collision.gameObject.GetComponent<Rigidbody>());
                             Destroy(collision.gameObject.GetComponent<MeshCollider>());
@@ -152,6 +157,10 @@ public class KnifeScript : MonoBehaviour
                         newMeshes.Item2.GetComponent<MeshCollider>().sharedMesh = newMeshes.Item2.GetComponent<MeshFilter>().sharedMesh;
                         newMeshes.Item1.SetActive(true); // New objects are now visible
                         newMeshes.Item2.SetActive(true);
+                        newMeshes.Item1.name = $"CutObject#{cuts}";
+                        cuts++;
+                        newMeshes.Item2.name = $"CutObject#{cuts}";
+                        cuts++;
                         Destroy(collision.gameObject); // Old object is no longer needed
                     }
                 }

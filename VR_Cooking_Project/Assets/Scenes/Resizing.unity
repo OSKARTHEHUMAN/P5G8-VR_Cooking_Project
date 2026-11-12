@@ -3737,7 +3737,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aa335b86e1f221643914efafada970f8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KnifeScript
-  canSlice: 1
   sliceCooldown: 1
   minSize: 0.03
   retryDistanceModifier: 0.001
@@ -5627,6 +5626,14 @@ PrefabInstance:
     - target: {fileID: 415798770365595810, guid: 1f77bf8f8a2344748bf37cdf97030479, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1708029817662841490, guid: 1f77bf8f8a2344748bf37cdf97030479, type: 3}
+      propertyPath: m_LinearDamping
+      value: 0.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 1708029817662841490, guid: 1f77bf8f8a2344748bf37cdf97030479, type: 3}
+      propertyPath: m_AngularDamping
+      value: 0.9
       objectReference: {fileID: 0}
     - target: {fileID: 7730051439663486099, guid: 1f77bf8f8a2344748bf37cdf97030479, type: 3}
       propertyPath: m_Name
