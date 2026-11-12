@@ -2247,7 +2247,7 @@ MonoBehaviour:
   timeToReturn: 0.5
   currentTime: 0
   nameCollider: 
-  isReturning: 0
+  canReturn: 1
 --- !u!1 &394597679
 GameObject:
   m_ObjectHideFlags: 0
@@ -3347,7 +3347,7 @@ MonoBehaviour:
   timeToReturn: 0.5
   currentTime: 0
   nameCollider: 
-  isReturning: 0
+  canReturn: 1
 --- !u!1001 &773598425
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3807,7 +3807,7 @@ MonoBehaviour:
   timeToReturn: 0.5
   currentTime: 0
   nameCollider: 
-  isReturning: 0
+  canReturn: 1
 --- !u!1 &971172971 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 2960901530563466850, guid: 90dcef057da1c414eb5b90555db2ae23, type: 3}
@@ -3838,7 +3838,7 @@ MonoBehaviour:
   timeToReturn: 0.5
   currentTime: 0
   nameCollider: 
-  isReturning: 0
+  canReturn: 1
 --- !u!1001 &978571052
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3917,7 +3917,7 @@ PrefabInstance:
       objectReference: {fileID: 1397752076}
     - target: {fileID: 2374333871123433516, guid: ebb61437f254e884fbbda41a9c7926cd, type: 3}
       propertyPath: m_VersionIndex
-      value: 173
+      value: 176
       objectReference: {fileID: 0}
     - target: {fileID: 5531774661056770901, guid: ebb61437f254e884fbbda41a9c7926cd, type: 3}
       propertyPath: m_Name
@@ -3929,7 +3929,7 @@ PrefabInstance:
       objectReference: {fileID: 1917183188}
     - target: {fileID: 5997052604521418680, guid: ebb61437f254e884fbbda41a9c7926cd, type: 3}
       propertyPath: m_VersionIndex
-      value: 709
+      value: 712
       objectReference: {fileID: 0}
     - target: {fileID: 6192363501996302270, guid: ebb61437f254e884fbbda41a9c7926cd, type: 3}
       propertyPath: m_Mesh
@@ -4192,7 +4192,7 @@ MonoBehaviour:
   timeToReturn: 0.5
   currentTime: 0
   nameCollider: 
-  isReturning: 0
+  canReturn: 1
 --- !u!1 &1036087136
 GameObject:
   m_ObjectHideFlags: 0
@@ -4254,7 +4254,7 @@ MonoBehaviour:
   timeToReturn: 0.5
   currentTime: 0
   nameCollider: 
-  isReturning: 0
+  canReturn: 1
 --- !u!1001 &1130956238
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6095,7 +6095,7 @@ MonoBehaviour:
   timeToReturn: 0.5
   currentTime: 0
   nameCollider: 
-  isReturning: 0
+  canReturn: 1
 --- !u!1 &1422865901
 GameObject:
   m_ObjectHideFlags: 0
@@ -6384,7 +6384,7 @@ MonoBehaviour:
   timeToReturn: 0.5
   currentTime: 0
   nameCollider: 
-  isReturning: 0
+  canReturn: 1
 --- !u!1 &1551093798
 GameObject:
   m_ObjectHideFlags: 0
@@ -7634,7 +7634,7 @@ MonoBehaviour:
   timeToReturn: 0.5
   currentTime: 0
   nameCollider: 
-  isReturning: 0
+  canReturn: 1
 --- !u!43 &1948820114
 Mesh:
   m_ObjectHideFlags: 0
@@ -7977,7 +7977,7 @@ MonoBehaviour:
   timeToReturn: 0.5
   currentTime: 0
   nameCollider: 
-  isReturning: 0
+  canReturn: 1
 --- !u!1 &2015895716
 GameObject:
   m_ObjectHideFlags: 0
@@ -8108,7 +8108,7 @@ MonoBehaviour:
   timeToReturn: 0.5
   currentTime: 0
   nameCollider: 
-  isReturning: 0
+  canReturn: 1
 --- !u!1 &2097073069
 GameObject:
   m_ObjectHideFlags: 0
