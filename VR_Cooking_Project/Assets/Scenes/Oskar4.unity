@@ -279,6 +279,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 825c5123f1d43c1489c3c2f4861476b0, type: 3}
   m_PrefabInstance: {fileID: 1135661209}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &30808472 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 715802943977832779, guid: d084768aca1e81a4e93ecb7296b73120, type: 3}
+  m_PrefabInstance: {fileID: 2678980544196838715}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6d7e378f581e124d9b578221562d6a1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FoodSnap
 --- !u!1 &43070164
 GameObject:
   m_ObjectHideFlags: 0
@@ -1653,11 +1664,11 @@ PrefabInstance:
     - target: {fileID: 6602705081433266105, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
       propertyPath: m_SelectExited.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 1737012722}
     - target: {fileID: 6602705081433266105, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
       propertyPath: m_SelectEntered.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 1737012722}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6545,6 +6556,17 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 1421753651}
   m_SourcePrefab: {fileID: 100100000, guid: 1f77bf8f8a2344748bf37cdf97030479, type: 3}
+--- !u!114 &1737012722 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 945373390788031954, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
+  m_PrefabInstance: {fileID: 186708702}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6d7e378f581e124d9b578221562d6a1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FoodSnap
 --- !u!1001 &1805809049
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7531,11 +7553,11 @@ PrefabInstance:
     - target: {fileID: 6517683702690787938, guid: d084768aca1e81a4e93ecb7296b73120, type: 3}
       propertyPath: m_SelectExited.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 30808472}
     - target: {fileID: 6517683702690787938, guid: d084768aca1e81a4e93ecb7296b73120, type: 3}
       propertyPath: m_SelectEntered.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 30808472}
     - target: {fileID: 8645702101048307581, guid: d084768aca1e81a4e93ecb7296b73120, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.5458278

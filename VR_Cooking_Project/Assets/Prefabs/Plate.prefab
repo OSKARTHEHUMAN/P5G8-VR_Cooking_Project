@@ -312,7 +312,7 @@ MonoBehaviour:
   m_SelectEntered:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 715802943977832779}
         m_TargetAssemblyTypeName: FoodSnap, Assembly-CSharp
         m_MethodName: OnHeld
         m_Mode: 1
@@ -327,7 +327,7 @@ MonoBehaviour:
   m_SelectExited:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 715802943977832779}
         m_TargetAssemblyTypeName: FoodSnap, Assembly-CSharp
         m_MethodName: OnReleased
         m_Mode: 1
