@@ -12,8 +12,23 @@ public class SpiceRotation : MonoBehaviour
     public float xSpice;
     public float zSpice;
     public float lowerRotBound = 70f;
-    public float upperRotBound = 110f;
+    public float upperRotBound = 290f;
+    [SerializeField] private ParticleSystem particleSystem;
+    private bool isLidOpen = false;
 
+
+    public void openLid()
+    {
+        if (!isLidOpen)
+        {
+            isLidOpen = true;
+
+            if (particleSystem != null)
+            {
+                particleSystem.Play();
+            }
+        }
+    }
 
 
 
@@ -21,11 +36,14 @@ public class SpiceRotation : MonoBehaviour
     void Start()
     {
         spiceParticleEmitter = GameObject.FindGameObjectWithTag("SpiceParticle");
+        particleSystem = spiceParticleEmitter.GetComponent<ParticleSystem>();
+        particleSystem.Play();
 
         spiceRotation = spiceParticleEmitter.transform;
 
-        spiceRotation.rotation = new Quaternion(xSpice, spiceRotation.rotation.y, zSpice, spiceRotation.rotation.w);
-    } 
+        //spiceRotation.rotation = new Quaternion(xSpice, spiceRotation.rotation.y, zSpice, spiceRotation.rotation.w);
+    }
+
 
     // Update is called once per frame
     void Update()
@@ -35,7 +53,8 @@ public class SpiceRotation : MonoBehaviour
         xSpice = spiceRotation.eulerAngles.x;
         zSpice = spiceRotation.eulerAngles.z;
 
-        if (xSpice >= lowerRotBound && xSpice <= upperRotBound || zSpice >= lowerRotBound && zSpice <= upperRotBound)
+        if ((xSpice >= lowerRotBound && xSpice <= upperRotBound) ||
+            (zSpice >= lowerRotBound && zSpice <= upperRotBound))
         {
             var emission = spiceParticleEmitter.GetComponent<ParticleSystem>().emission;
             emission.enabled = true;
@@ -46,6 +65,17 @@ public class SpiceRotation : MonoBehaviour
             emission.enabled = false;
         }
 
-
+        /*private void isBetween(float f, float lower, float upper)
+        {
+            if (f >= lower && f <= upper || f = -lower && f >= -upper)
+            {
+                return true;
+            }
+            else
+            {
+                return false;
+            }
+        }*/
     }
+
 }
