@@ -1673,6 +1673,22 @@ PrefabInstance:
       propertyPath: m_SelectEntered.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
       objectReference: {fileID: 1737012722}
+    - target: {fileID: 6822849228061609870, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
+      propertyPath: m_Materials.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6822849228061609870, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: -6478536213147159724, guid: 76f1b00be9b67b442b4ca8fbe712960b, type: 3}
+    - target: {fileID: 6880895234553303531, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
+      propertyPath: m_Materials.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6880895234553303531, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: -6478536213147159724, guid: 76f1b00be9b67b442b4ca8fbe712960b, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4887,6 +4903,7 @@ MeshRenderer:
   m_RendererPriority: 0
   m_Materials:
   - {fileID: 2100000, guid: e2ed0f0981828b345a330570590060e8, type: 2}
+  - {fileID: 2100000, guid: 53e0cde4d8381bd409f1affc3c95287e, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -7808,6 +7825,14 @@ PrefabInstance:
       propertyPath: m_Center.z
       value: -1.7
       objectReference: {fileID: 0}
+    - target: {fileID: 1000354997821309695, guid: 1ed57c53f00d5694c940d3b90a097fff, type: 3}
+      propertyPath: m_Materials.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1000354997821309695, guid: 1ed57c53f00d5694c940d3b90a097fff, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 2959e49b82b181b478f1e0c418498c0a, type: 2}
     - target: {fileID: 2147610724842900791, guid: 1ed57c53f00d5694c940d3b90a097fff, type: 3}
       propertyPath: m_InteractionManager
       value: 
