@@ -1523,11 +1523,11 @@ Transform:
   m_GameObject: {fileID: 93754888}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.72279555, z: -0, w: 0.69106203}
-  m_LocalPosition: {x: -1.192, y: 1.191, z: 1.721}
+  m_LocalPosition: {x: 0.167, y: 1.131, z: 1.657}
   m_LocalScale: {x: 0.06000001, y: 0.059999995, z: 0.06000001}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 704874291}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &125894757 stripped
 GameObject:
@@ -1703,7 +1703,7 @@ Transform:
   m_GameObject: {fileID: 188941539}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.72279555, z: -0, w: 0.69106203}
-  m_LocalPosition: {x: 0.162, y: 1.0191541, z: 1.657}
+  m_LocalPosition: {x: 1.0301162, y: 1.06, z: -1.6094949}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3381,6 +3381,7 @@ Transform:
   - {fileID: 1551093799}
   - {fileID: 188941540}
   - {fileID: 1414091953}
+  - {fileID: 93754889}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &733659976 stripped
@@ -4788,6 +4789,10 @@ PrefabInstance:
     - target: {fileID: 4696687432668251050, guid: ffafbdef7d3b3d742b89ec160eaec445, type: 3}
       propertyPath: m_SelectEntered.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 5238284471214128382, guid: ffafbdef7d3b3d742b89ec160eaec445, type: 3}
+      propertyPath: m_Enabled
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8691454191263630714, guid: ffafbdef7d3b3d742b89ec160eaec445, type: 3}
       propertyPath: m_Name
@@ -7959,7 +7964,6 @@ SceneRoots:
   - {fileID: 454999346}
   - {fileID: 1230757389}
   - {fileID: 1369360333}
-  - {fileID: 93754889}
   - {fileID: 1140618947}
   - {fileID: 150143044}
   - {fileID: 1272172508}
