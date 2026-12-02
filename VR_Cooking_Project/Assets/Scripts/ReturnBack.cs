@@ -54,7 +54,7 @@ public class ReturnBack : MonoBehaviour
 
             snapped = true;
         }
-        if (collision.gameObject.tag == "SnapSpot" && collision.gameObject.name == nameCollider)
+        if (collision.gameObject.tag == "SnapSpot" && collision.gameObject.name == nameCollider && collision.gameObject.GetComponent<SnapChecker>().isSnapped == false)
         {
             returnSpot = collision.gameObject;
             thisGameObject.GetComponent<Rigidbody>().useGravity = false;
