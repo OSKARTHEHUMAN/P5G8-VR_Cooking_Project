@@ -13,11 +13,12 @@ public class KnifeScript : MonoBehaviour
     public float retryDistanceModifier;
     int retryAttemps;
     int cuts;
+    public bool isHeld;
 
     private void OnCollisionEnter(Collision collision)
     {
         // Check if the collision should allow cutting
-        if (collision.gameObject.tag == "Cuttable" && canSlice)
+        if (collision.gameObject.tag == "Cuttable" && canSlice && isHeld)
         {
 
 
@@ -219,5 +220,10 @@ public class KnifeScript : MonoBehaviour
         {
             return false;
         }
+    }
+
+    public void ChangeHeldValue()
+    {
+        isHeld = !isHeld;
     }
 }
