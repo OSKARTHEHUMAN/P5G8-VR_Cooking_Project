@@ -145,7 +145,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fcf496a09e3851d47975e1d01f14c8b1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIButton
-  instructionManager: {fileID: 0}
+  instructionManager: {fileID: 3642166688656173645}
   direction: 0
 --- !u!1 &4161452573432130410
 GameObject:
@@ -292,7 +292,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fcf496a09e3851d47975e1d01f14c8b1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIButton
-  instructionManager: {fileID: 0}
+  instructionManager: {fileID: 3642166688656173645}
   direction: 1
 --- !u!1 &4598080420749877748
 GameObject:

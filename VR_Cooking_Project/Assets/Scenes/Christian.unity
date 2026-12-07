@@ -2919,7 +2919,7 @@ MonoBehaviour:
   m_EnableGamepadInput: 0
   m_EnableJoystickInput: 0
   m_PointAction: {fileID: 0}
-  m_LeftClickAction: {fileID: 3279264004350380116, guid: c348712bda248c246b8c49b3db54643f, type: 3}
+  m_LeftClickAction: {fileID: 0}
   m_MiddleClickAction: {fileID: 0}
   m_RightClickAction: {fileID: 0}
   m_ScrollWheelAction: {fileID: 0}
@@ -4995,35 +4995,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: ffafbdef7d3b3d742b89ec160eaec445, type: 3}
---- !u!1 &1151395459 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 4161452573432130410, guid: 4ed596862ad1d9f4880ff66ff834bbcb, type: 3}
-  m_PrefabInstance: {fileID: 1356504736}
-  m_PrefabAsset: {fileID: 0}
---- !u!224 &1151395460 stripped
-RectTransform:
-  m_CorrespondingSourceObject: {fileID: 4706482322945399266, guid: 4ed596862ad1d9f4880ff66ff834bbcb, type: 3}
-  m_PrefabInstance: {fileID: 1356504736}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1151395465
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1151395459}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 07b3638c2f5db5b479ff24c2859713d4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit.Samples.StarterAssets::UnityEngine.XR.Interaction.Toolkit.Samples.StarterAssets.XRPokeFollowAffordance
-  m_PokeFollowTransform: {fileID: 1151395460}
-  m_SmoothingSpeed: 16
-  m_ReturnToInitialPosition: 1
-  m_ApplyIfChildIsTarget: 1
-  m_ClampToMaxDistance: 0
-  m_MaxDistance: 1000
-  m_PokeFilter: {fileID: 0}
 --- !u!1 &1194774490 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -208595431880416365, guid: c83e0b1cba32ec94c80e22c2e2da841a, type: 3}
@@ -5713,36 +5684,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: whiteboard (1)
       objectReference: {fileID: 0}
-    - target: {fileID: 5938263968171322562, guid: 4ed596862ad1d9f4880ff66ff834bbcb, type: 3}
-      propertyPath: instructionManager
-      value: 
-      objectReference: {fileID: 1356504737}
-    - target: {fileID: 6680459996009797982, guid: 4ed596862ad1d9f4880ff66ff834bbcb, type: 3}
-      propertyPath: instructionManager
-      value: 
-      objectReference: {fileID: 1356504737}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 4161452573432130410, guid: 4ed596862ad1d9f4880ff66ff834bbcb, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1151395465}
-    - targetCorrespondingSourceObject: {fileID: 3582493161614959313, guid: 4ed596862ad1d9f4880ff66ff834bbcb, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1857126138}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 4ed596862ad1d9f4880ff66ff834bbcb, type: 3}
---- !u!114 &1356504737 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3642166688656173645, guid: 4ed596862ad1d9f4880ff66ff834bbcb, type: 3}
-  m_PrefabInstance: {fileID: 1356504736}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6df8dceccce51d449b10da2a9ae68f2e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::InstructionManager
 --- !u!1001 &1369360333
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5795,6 +5741,22 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4664808550123694612, guid: 6cabf54e16191dc4bb11c6198822195c, type: 3}
+      propertyPath: m_EnableFarCasting
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4664808550123694612, guid: 6cabf54e16191dc4bb11c6198822195c, type: 3}
+      propertyPath: m_UIPressInput.m_InputActionReferencePerformed
+      value: 
+      objectReference: {fileID: 187161793506945269, guid: c348712bda248c246b8c49b3db54643f, type: 3}
+    - target: {fileID: 8175549663248403800, guid: 6cabf54e16191dc4bb11c6198822195c, type: 3}
+      propertyPath: m_EnableFarCasting
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8175549663248403800, guid: 6cabf54e16191dc4bb11c6198822195c, type: 3}
+      propertyPath: m_UIPressInput.m_InputActionReferencePerformed
+      value: 
+      objectReference: {fileID: -6131295136447488360, guid: c348712bda248c246b8c49b3db54643f, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6935,35 +6897,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 704874291}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1857126132 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 3582493161614959313, guid: 4ed596862ad1d9f4880ff66ff834bbcb, type: 3}
-  m_PrefabInstance: {fileID: 1356504736}
-  m_PrefabAsset: {fileID: 0}
---- !u!224 &1857126133 stripped
-RectTransform:
-  m_CorrespondingSourceObject: {fileID: 5045109797564227798, guid: 4ed596862ad1d9f4880ff66ff834bbcb, type: 3}
-  m_PrefabInstance: {fileID: 1356504736}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1857126138
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1857126132}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 07b3638c2f5db5b479ff24c2859713d4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit.Samples.StarterAssets::UnityEngine.XR.Interaction.Toolkit.Samples.StarterAssets.XRPokeFollowAffordance
-  m_PokeFollowTransform: {fileID: 1857126133}
-  m_SmoothingSpeed: 16
-  m_ReturnToInitialPosition: 1
-  m_ApplyIfChildIsTarget: 1
-  m_ClampToMaxDistance: 0
-  m_MaxDistance: 1000
-  m_PokeFilter: {fileID: 0}
 --- !u!1 &1870635243
 GameObject:
   m_ObjectHideFlags: 0
