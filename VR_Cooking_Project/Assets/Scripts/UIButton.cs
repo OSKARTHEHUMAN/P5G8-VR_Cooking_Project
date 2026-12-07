@@ -19,11 +19,15 @@ public class UIButton : MonoBehaviour
     {
         if (direction && instructionManager.currentInstruction == instructionManager.instructions.Length - 1)
         {
-            button.interactable = true;
+            button.interactable = false;
         }
         else if (!direction && instructionManager.currentInstruction == 0)
         {
             button.interactable = false;
+        }
+        else
+        {
+            button.interactable = true;
         }
     }
 }
