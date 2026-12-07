@@ -9,6 +9,7 @@ public class InstructionManager : MonoBehaviour
     public TextMeshProUGUI pageCounterText;
     public int currentInstruction = 0;
     public UIButton[] buttons;
+    public GameObject[] animationObjects;
 
     private void Start()
     {
@@ -30,5 +31,26 @@ public class InstructionManager : MonoBehaviour
         {
             buttons[i].CheckInteractable();
         }
+        switch (currentInstruction) 
+        {
+            case 1:
+                animationObjects[0].SetActive(true);
+
+                break;
+            case 3:
+                animationObjects[1].SetActive(true);
+                break;
+            case 5:
+                animationObjects[2].SetActive(true);
+                break;
+            default:
+                animationObjects[0].SetActive(false);
+                animationObjects[1].SetActive(false);
+                animationObjects[2].SetActive(false);
+                break;
+
+        }
+
     }
+    
 }
