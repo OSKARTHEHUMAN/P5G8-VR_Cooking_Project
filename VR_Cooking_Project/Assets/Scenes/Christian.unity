@@ -7778,6 +7778,63 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 2aacec880978f374b8de7d36a98f13d9, type: 3}
+--- !u!1001 &6449987845250631007
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 518567785830290556, guid: b92ac202512bc1c40adbe8c431b992f6, type: 3}
+      propertyPath: m_Name
+      value: Frozen Vegetables
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478005483430980442, guid: b92ac202512bc1c40adbe8c431b992f6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 3.0301197
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478005483430980442, guid: b92ac202512bc1c40adbe8c431b992f6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.28385
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478005483430980442, guid: b92ac202512bc1c40adbe8c431b992f6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.03465247
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478005483430980442, guid: b92ac202512bc1c40adbe8c431b992f6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.025605222
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478005483430980442, guid: b92ac202512bc1c40adbe8c431b992f6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.7413243
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478005483430980442, guid: b92ac202512bc1c40adbe8c431b992f6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.669991
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478005483430980442, guid: b92ac202512bc1c40adbe8c431b992f6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.029912425
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478005483430980442, guid: b92ac202512bc1c40adbe8c431b992f6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478005483430980442, guid: b92ac202512bc1c40adbe8c431b992f6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478005483430980442, guid: b92ac202512bc1c40adbe8c431b992f6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: b92ac202512bc1c40adbe8c431b992f6, type: 3}
 --- !u!1001 &8353701650422082541
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7988,3 +8045,4 @@ SceneRoots:
   - {fileID: 3909623658651247263}
   - {fileID: 704874291}
   - {fileID: 1356504736}
+  - {fileID: 6449987845250631007}
