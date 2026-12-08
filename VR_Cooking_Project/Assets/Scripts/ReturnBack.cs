@@ -21,6 +21,7 @@ public class ReturnBack : MonoBehaviour
     public float timeToReturn;
     public float currentTime;
     public string nameCollider;
+    public string nameCollider2;
     public bool canReturn = true;
 
     public void Awake()
@@ -45,7 +46,7 @@ public class ReturnBack : MonoBehaviour
     public void OnCollisionEnter(Collision collision)
     {
 
-        if (pot == true && collision.gameObject.name == nameCollider)
+        if (pot == true && collision.gameObject.name == nameCollider || collision.gameObject.name == nameCollider2)
         {
             returnSpot = potSpot.gameObject;
             //thisGameObject.GetComponent<Rigidbody>().useGravity = false;
