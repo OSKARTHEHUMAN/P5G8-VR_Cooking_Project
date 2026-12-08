@@ -48,7 +48,7 @@ Material:
     - _QueueControl: 0
     - _QueueOffset: 0
     - _Smoothness: 0.64
-    - _StartStream: 1
+    - _StartStream: 0
     m_Colors:
     - _Color: {r: 0.31541076, g: 0.3584906, b: 0.16740833, a: 1}
   m_BuildTextureStacks: []
