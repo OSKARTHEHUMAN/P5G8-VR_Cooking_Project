@@ -20,11 +20,13 @@ public class InstructionManager : MonoBehaviour
     {
         if (direction)
         {
-            instructionsText.text = instructions[currentInstruction++];
+            currentInstruction++;
+            instructionsText.text = instructions[currentInstruction];
         }
         else
         {
-            instructionsText.text = instructions[currentInstruction--];
+            currentInstruction--;
+            instructionsText.text = instructions[currentInstruction];
         }
         pageCounterText.text = $"{currentInstruction + 1}/{instructions.Length}";
         for (int i = 0; i < buttons.Length; i++)
