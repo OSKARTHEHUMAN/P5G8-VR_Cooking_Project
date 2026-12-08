@@ -9889,7 +9889,7 @@ MonoBehaviour:
   lowerRotBound: 70
   upperRotBound: 270
   particleSystem: {fileID: 0}
-  isLidOpen: 0
+  isLidOpen: 1
   nameOfLid: LidSpice
 --- !u!1 &1580982658
 GameObject:
