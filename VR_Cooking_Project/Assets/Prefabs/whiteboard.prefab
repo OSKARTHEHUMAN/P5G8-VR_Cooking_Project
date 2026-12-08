@@ -435,10 +435,11 @@ MonoBehaviour:
   instructions:
   - "S\xE6t en pande p\xE5 komfuret"
   - "H\xE6ld lidt olie p\xE5 panden"
-  - fra fryseren
-  - "\xC5bn posen og h\xE6ld  gr\xF8ntsager p\xE5 panden"
+  - "Hent de frosne gr\xF8ntsager fra k\xF8leskabet(Broccoli mix)"
+  - "\xC5bn posen og h\xE6ld gr\xF8ntsager p\xE5 panden"
   - "T\xE6nd komfuret p\xE5 middel varme i 5 minutter"
   - "H\xE6ld f\xE6rdig \xE6g p\xE5 panden"
+  - "H\xE6ld en halv kop vand p\xE5 panden"
   - "Lad stege i 5 minutter p\xE5 middel varme"
   - Sluk komfur
   - "H\xE6ld salt og peber p\xE5 omeletten"
@@ -448,6 +449,7 @@ MonoBehaviour:
   buttons:
   - {fileID: 6680459996009797982}
   - {fileID: 5938263968171322562}
+  animationObjects: []
 --- !u!1 &7013170808291210837
 GameObject:
   m_ObjectHideFlags: 0

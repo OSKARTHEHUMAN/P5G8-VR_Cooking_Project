@@ -5,6 +5,9 @@ public class Pan : MonoBehaviour, iHeatable
 {
     public float fryAmount = 0;
     [SerializeField] float coolOffAmount = 0.1f;
+    int vegetableAmount;
+    public GameObject[] prePlacedVegetables;
+    public FrozenVegetable frozenVegetables;
 
     List<iFryable> fryingList = new List<iFryable>();
     void OnCollisionEnter(Collision collision)
@@ -48,4 +51,45 @@ public class Pan : MonoBehaviour, iHeatable
         }
     }
 
+    public void AddVegetables()
+    {
+        vegetableAmount++;
+        if (vegetableAmount % 2 == 0)
+        {
+            switch (vegetableAmount / 2)
+            {
+                case 1:
+                    prePlacedVegetables[0].SetActive(true);
+                    break;
+                case 2:
+                    prePlacedVegetables[1].SetActive(true);
+                    break;
+                case 3:
+                    prePlacedVegetables[2].SetActive(true);
+                    break;
+                case 4:
+                    prePlacedVegetables[3].SetActive(true);
+                    break;
+                case 5:
+                    prePlacedVegetables[4].SetActive(true);
+                    break;
+                case 6:
+                    prePlacedVegetables[5].SetActive(true);
+                    break;
+                case 7:
+                    prePlacedVegetables[6].SetActive(true);
+                    break;
+                case 8:
+                    prePlacedVegetables[7].SetActive(true);
+                    break;
+                case 9:
+                    prePlacedVegetables[8].SetActive(true);
+                    frozenVegetables.canPour = false;
+                    break;
+                default:
+                    break;
+            }
+        }
+        
+    }
 }

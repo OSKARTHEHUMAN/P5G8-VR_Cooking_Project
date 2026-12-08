@@ -21,6 +21,7 @@ public class ReturnBack : MonoBehaviour
     public float timeToReturn;
     public float currentTime;
     public string nameCollider;
+    public string nameCollider2;
     public bool canReturn = true;
 
     public void Awake()
@@ -39,13 +40,13 @@ public class ReturnBack : MonoBehaviour
         if (pot == true && snapped == true)
         {
             thisGameObject.transform.position = potSpot.gameObject.transform.position;
-            thisGameObject.transform.rotation = new Quaternion(potSpot.gameObject.transform.rotation.x, thisGameObject.transform.rotation.y, potSpot.gameObject.transform.rotation.z, potSpot.gameObject.transform.rotation.w);
+            thisGameObject.transform.rotation = new Quaternion(potSpot.gameObject.transform.rotation.x, potSpot.transform.rotation.y, potSpot.gameObject.transform.rotation.z, potSpot.gameObject.transform.rotation.w);
         }
     }
     public void OnCollisionEnter(Collision collision)
     {
 
-        if (pot == true && collision.gameObject.name == nameCollider)
+        if (pot == true && collision.gameObject.name == nameCollider || collision.gameObject.name == nameCollider2)
         {
             returnSpot = potSpot.gameObject;
             //thisGameObject.GetComponent<Rigidbody>().useGravity = false;
