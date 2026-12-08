@@ -9702,8 +9702,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable
   m_InteractionManager: {fileID: 150143043}
-  m_Colliders:
-  - {fileID: 0}
+  m_Colliders: []
   m_InteractionLayers:
     m_Bits: 1
   m_DistanceCalculationMode: 1
@@ -9891,6 +9890,7 @@ MonoBehaviour:
   upperRotBound: 270
   particleSystem: {fileID: 0}
   isLidOpen: 0
+  nameOfLid: LidSpice
 --- !u!1 &1580982658
 GameObject:
   m_ObjectHideFlags: 0
@@ -11950,7 +11950,7 @@ GameObject:
   - component: {fileID: 8373555443980122111}
   - component: {fileID: 8373555443980122110}
   m_Layer: 0
-  m_Name: Lid
+  m_Name: LidSpice
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

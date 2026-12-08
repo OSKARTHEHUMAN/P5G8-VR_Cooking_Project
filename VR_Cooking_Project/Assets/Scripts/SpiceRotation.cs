@@ -14,7 +14,8 @@ public class SpiceRotation : MonoBehaviour
     public float lowerRotBound = 70f;
     public float upperRotBound = 290f;
     [SerializeField] private new ParticleSystem particleSystem;
-    public bool isLidOpen = false;
+    public bool isLidOpen = true;
+    public string nameOfLid;
 
 
     public void openLid()
@@ -40,7 +41,20 @@ public class SpiceRotation : MonoBehaviour
         }
 
     }
-
+    public void OnCollisionEnter(Collision collision)
+    {
+        if (collision.gameObject.name == nameOfLid) 
+        {
+            closeLid();
+        }
+    }
+    public void OnCollisionExit(Collision collision)
+    {
+        if(collision.gameObject.name == nameOfLid) 
+        {
+            openLid(); 
+        }
+    }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()

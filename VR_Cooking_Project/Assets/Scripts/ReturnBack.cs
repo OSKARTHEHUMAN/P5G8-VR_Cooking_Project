@@ -39,7 +39,7 @@ public class ReturnBack : MonoBehaviour
         if (pot == true && snapped == true)
         {
             thisGameObject.transform.position = potSpot.gameObject.transform.position;
-            thisGameObject.transform.rotation = new Quaternion(potSpot.gameObject.transform.rotation.x, thisGameObject.transform.rotation.y, potSpot.gameObject.transform.rotation.z, potSpot.gameObject.transform.rotation.w);
+            thisGameObject.transform.rotation = new Quaternion(potSpot.gameObject.transform.rotation.x, potSpot.transform.rotation.y, potSpot.gameObject.transform.rotation.z, potSpot.gameObject.transform.rotation.w);
         }
     }
     public void OnCollisionEnter(Collision collision)
