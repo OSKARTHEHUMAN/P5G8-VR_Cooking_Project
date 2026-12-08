@@ -395,8 +395,8 @@ MonoBehaviour:
   flowDistanceMax: 4
   container: {fileID: 0}
   waterScale: 0.001
-  waterPosHeight: 0.000004
-  waterMaxHeight: 0.9
+  waterPosHeight: 0.000005
+  waterMaxHeight: 0.7
   currentHeight: 0
 --- !u!1 &7784728788090562775
 GameObject:

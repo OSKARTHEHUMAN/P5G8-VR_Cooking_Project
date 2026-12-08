@@ -2287,6 +2287,7 @@ MonoBehaviour:
   timeToReturn: 0.5
   currentTime: 0
   nameCollider: 
+  nameCollider2: 
   canReturn: 1
 --- !u!1 &394597679
 GameObject:
@@ -3406,6 +3407,7 @@ MonoBehaviour:
   timeToReturn: 0.5
   currentTime: 0
   nameCollider: 
+  nameCollider2: 
   canReturn: 1
 --- !u!1 &788872337
 GameObject:
@@ -3795,6 +3797,7 @@ MonoBehaviour:
   timeToReturn: 0.5
   currentTime: 0
   nameCollider: 
+  nameCollider2: 
   canReturn: 1
 --- !u!1 &971172971 stripped
 GameObject:
@@ -3826,6 +3829,7 @@ MonoBehaviour:
   timeToReturn: 0.5
   currentTime: 0
   nameCollider: 
+  nameCollider2: 
   canReturn: 1
 --- !u!1001 &978571052
 PrefabInstance:
@@ -4164,6 +4168,7 @@ MonoBehaviour:
   timeToReturn: 0.5
   currentTime: 0
   nameCollider: 
+  nameCollider2: 
   canReturn: 1
 --- !u!1 &1082244338 stripped
 GameObject:
@@ -4195,6 +4200,7 @@ MonoBehaviour:
   timeToReturn: 0.5
   currentTime: 0
   nameCollider: 
+  nameCollider2: 
   canReturn: 1
 --- !u!1001 &1130956238
 PrefabInstance:
@@ -4489,7 +4495,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!199 &1156492949
 ParticleSystemRenderer:
   serializedVersion: 7
@@ -10473,6 +10479,7 @@ MonoBehaviour:
   timeToReturn: 0.5
   currentTime: 0
   nameCollider: 
+  nameCollider2: 
   canReturn: 1
 --- !u!1 &1422865901
 GameObject:
@@ -10781,6 +10788,7 @@ MonoBehaviour:
   timeToReturn: 0.5
   currentTime: 0
   nameCollider: 
+  nameCollider2: 
   canReturn: 1
 --- !u!1 &1551093798
 GameObject:
@@ -11631,6 +11639,7 @@ MonoBehaviour:
   timeToReturn: 0.5
   currentTime: 0
   nameCollider: 
+  nameCollider2: 
   canReturn: 1
 --- !u!43 &1948820114
 Mesh:
@@ -12056,6 +12065,7 @@ MonoBehaviour:
   timeToReturn: 0.5
   currentTime: 0
   nameCollider: 
+  nameCollider2: 
   canReturn: 1
 --- !u!1 &2097073069
 GameObject:
@@ -12113,10 +12123,6 @@ PrefabInstance:
       propertyPath: container
       value: 
       objectReference: {fileID: 1573524797}
-    - target: {fileID: 3953130109729518585, guid: 4b6194a4387f8fa418c7d4f52998283c, type: 3}
-      propertyPath: waterPosHeight
-      value: 0.000005
-      objectReference: {fileID: 0}
     - target: {fileID: 6974517482638773648, guid: 4b6194a4387f8fa418c7d4f52998283c, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.931
