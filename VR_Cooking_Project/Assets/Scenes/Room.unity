@@ -3542,34 +3542,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 3642166688656173645, guid: 4ed596862ad1d9f4880ff66ff834bbcb, type: 3}
-      propertyPath: instructions.Array.size
-      value: 10
-      objectReference: {fileID: 0}
-    - target: {fileID: 3642166688656173645, guid: 4ed596862ad1d9f4880ff66ff834bbcb, type: 3}
-      propertyPath: 'instructions.Array.data[2]'
-      value: "Hent de frosne gr\xF8ntsager fra k\xF8leskabet(Broccoli mix)"
-      objectReference: {fileID: 0}
-    - target: {fileID: 3642166688656173645, guid: 4ed596862ad1d9f4880ff66ff834bbcb, type: 3}
-      propertyPath: 'instructions.Array.data[3]'
-      value: "\xC5bn posen og h\xE6ld gr\xF8ntsager p\xE5 panden"
-      objectReference: {fileID: 0}
-    - target: {fileID: 3642166688656173645, guid: 4ed596862ad1d9f4880ff66ff834bbcb, type: 3}
-      propertyPath: 'instructions.Array.data[6]'
-      value: "H\xE6ld en halv kop vand p\xE5 panden"
-      objectReference: {fileID: 0}
-    - target: {fileID: 3642166688656173645, guid: 4ed596862ad1d9f4880ff66ff834bbcb, type: 3}
-      propertyPath: 'instructions.Array.data[7]'
-      value: "Lad stege i 5 minutter p\xE5 middel varme"
-      objectReference: {fileID: 0}
-    - target: {fileID: 3642166688656173645, guid: 4ed596862ad1d9f4880ff66ff834bbcb, type: 3}
-      propertyPath: 'instructions.Array.data[8]'
-      value: Sluk komfur
-      objectReference: {fileID: 0}
-    - target: {fileID: 3642166688656173645, guid: 4ed596862ad1d9f4880ff66ff834bbcb, type: 3}
-      propertyPath: 'instructions.Array.data[9]'
-      value: "H\xE6ld salt og peber p\xE5 omeletten"
-      objectReference: {fileID: 0}
     - target: {fileID: 4262061614941967076, guid: 4ed596862ad1d9f4880ff66ff834bbcb, type: 3}
       propertyPath: m_Camera
       value: 
