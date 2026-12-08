@@ -13,8 +13,8 @@ public class SpiceRotation : MonoBehaviour
     public float zSpice;
     public float lowerRotBound = 70f;
     public float upperRotBound = 290f;
-    [SerializeField] private ParticleSystem particleSystem;
-    private bool isLidOpen = false;
+    [SerializeField] private new ParticleSystem particleSystem;
+    public bool isLidOpen = false;
 
 
     public void openLid()
@@ -30,13 +30,31 @@ public class SpiceRotation : MonoBehaviour
         }
     }
 
+    public void closeLid()
+    {
+        isLidOpen = false;
+        if (particleSystem != null)
+        {
+            var emission = particleSystem.emission;
+            emission.enabled = false;
+        }
+
+    }
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        spiceParticleEmitter = GameObject.FindGameObjectWithTag("SpiceParticle");
+        if (spiceParticleEmitter == null)
+        {
+            spiceParticleEmitter = GameObject.FindGameObjectWithTag("SpiceParticle");
+        }
+
         particleSystem = spiceParticleEmitter.GetComponent<ParticleSystem>();
+
+        var emission = particleSystem.emission;
+        emission.enabled = false;
+
         particleSystem.Play();
 
         spiceRotation = spiceParticleEmitter.transform;
@@ -48,7 +66,12 @@ public class SpiceRotation : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-
+        if(!isLidOpen)
+        {
+            var emission = particleSystem.emission;
+            emission.enabled = false;
+            return;
+        }
 
         xSpice = spiceRotation.eulerAngles.x;
         zSpice = spiceRotation.eulerAngles.z;
