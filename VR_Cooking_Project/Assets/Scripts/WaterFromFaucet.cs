@@ -13,9 +13,9 @@ public class WaterFromFaucet : MonoBehaviour
     public float currentHeight;
     void Update()
     {
-        
-        RaycastHit hit;
-        Physics.Raycast(flowingSpot.transform.position, flowingSpot.transform.up, out hit, flowDistanceMax);
+
+            RaycastHit hit;
+            Physics.Raycast(flowingSpot.transform.position, flowingSpot.transform.up, out hit, flowDistanceMax);
         if(hit.collider.gameObject == container && currentHeight <= waterMaxHeight)
         {
             //float scaledValue = (waterScale + waterPosHeight) / (waterMaxHeight);
@@ -26,6 +26,8 @@ public class WaterFromFaucet : MonoBehaviour
             water.transform.position = new Vector3(water.transform.position.x, water.transform.position.y + waterPosHeight, water.transform.position.z);
         }
         Debug.DrawRay(flowingSpot.transform.position, flowingSpot.transform.up, Color.red, flowDistanceMax);
+        
+        
     }
 
 }
