@@ -3,14 +3,23 @@ using UnityEngine;
 public class FrozenVegetable : Pourable
 {
     public GameObject[] Vegetables;
+    int vegetableNumber;
     public override bool CheckPouring()
     {
-        // Only pour one way
-        return true;
+        if (Vector3.Angle((-transform.right) + (-transform.forward), Vector3.up) > tippingAngle)
+        {
+            return true;
+        }
+        return false;
     }
 
     public override void Pour()
     {
-        // instantiate vegetables
+        Instantiate(Vegetables[vegetableNumber], pourPoint.transform.position, pourPoint.transform.rotation);
+        vegetableNumber++;
+        if (vegetableNumber > Vegetables.Length - 1)
+        {
+            vegetableNumber = 0;
+        }
     }
 }
