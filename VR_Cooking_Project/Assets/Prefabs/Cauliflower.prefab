@@ -9,6 +9,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4454998069465622728}
+  - component: {fileID: 3141333581570459222}
+  - component: {fileID: 2500161821167873368}
   m_Layer: 0
   m_Name: Cauliflower
   m_TagString: Untagged
@@ -25,7 +27,7 @@ Transform:
   m_GameObject: {fileID: 1088486341768568688}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.89244, y: 1, z: 0.69816}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -33,6 +35,39 @@ Transform:
   - {fileID: 4869283157474078930}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3141333581570459222
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1088486341768568688}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b6c9172dfa0350d46adc31e65de38b70, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Vegetable
+--- !u!65 &2500161821167873368
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1088486341768568688}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.07250087, y: 0.07178612, z: 0.07076247}
+  m_Center: {x: -0.0019874498, y: 0.010516711, z: 0.002072148}
 --- !u!1 &3090705858812461033
 GameObject:
   m_ObjectHideFlags: 0
@@ -60,7 +95,7 @@ Transform:
   m_GameObject: {fileID: 3090705858812461033}
   serializedVersion: 2
   m_LocalRotation: {x: -0.5, y: 0.5, z: 0.5, w: 0.5}
-  m_LocalPosition: {x: 0.3854097, y: 0.9413878, z: 1.0305831}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0.030145934, y: 0.030145934, z: 0.030145934}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -150,7 +185,7 @@ Transform:
   m_GameObject: {fileID: 5316418484897234251}
   serializedVersion: 2
   m_LocalRotation: {x: -0.5, y: 0.5, z: 0.5, w: 0.5}
-  m_LocalPosition: {x: 0.38554966, y: 0.9685985, z: 1.0296037}
+  m_LocalPosition: {x: 0, y: 0.02, z: 0}
   m_LocalScale: {x: 0.03925919, y: 0.03925919, z: 0.027639475}
   m_ConstrainProportionsScale: 0
   m_Children: []

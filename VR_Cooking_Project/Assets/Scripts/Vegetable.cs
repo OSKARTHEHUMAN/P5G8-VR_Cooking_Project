@@ -11,9 +11,7 @@ public class Vegetable : MonoBehaviour
     {
         if (collision.gameObject == pan)
         {
-
-
-
+            pan.GetComponent<Pan>().AddVegetables();
             Destroy(gameObject);
         }
     }

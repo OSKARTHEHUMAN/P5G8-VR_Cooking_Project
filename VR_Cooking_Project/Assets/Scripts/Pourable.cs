@@ -3,7 +3,7 @@ using UnityEngine;
 public class Pourable : MonoBehaviour
 {
     public float tippingAngle;
-    bool isHeld;
+    public bool isHeld;
     public bool canPour = true;
     public Transform pourPoint;
     void Update()
