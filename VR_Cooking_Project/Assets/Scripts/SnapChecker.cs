@@ -8,18 +8,24 @@ public class SnapChecker : MonoBehaviour
 
     public void OnCollisionEnter(Collision collision)
     {
-        if(collision.gameObject.GetComponent<ReturnBack>().snapped == true && snappedObject == null)
+        if (collision.gameObject.GetComponent<ReturnBack>() != null)
         {
-            isSnapped = true;
-            snappedObject = collision.gameObject;
+            if (collision.gameObject.GetComponent<ReturnBack>().snapped == true && snappedObject == null)
+            {
+                isSnapped = true;
+                snappedObject = collision.gameObject;
+            }
         }
     }
     public void OnCollisionExit(Collision collision)
     {
-        if(collision.gameObject.GetComponent <ReturnBack>().snapped == false && collision.gameObject == snappedObject)
+        if (collision.gameObject.GetComponent<ReturnBack>() != null)
         {
-            isSnapped = false;
-            snappedObject = null;
+            if (collision.gameObject.GetComponent<ReturnBack>().snapped == false && collision.gameObject == snappedObject)
+            {
+                isSnapped = false;
+                snappedObject = null;
+            }
         }
     }
 }

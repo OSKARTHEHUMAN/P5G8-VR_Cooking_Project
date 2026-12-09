@@ -1583,22 +1583,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 606563188317070868, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 785935996533361298, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1189237183431534705, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1308526839683504738, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 3374678930527277486, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
       propertyPath: originalSpot
       value: 
@@ -1647,49 +1631,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 4529282045448950593, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5826853004011322703, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6092084347223411916, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 6602705081433266105, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
       propertyPath: m_InteractionManager
       value: 
       objectReference: {fileID: 150143043}
-    - target: {fileID: 7970690957863192904, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8006577030545661756, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 3939388029036118852, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
-    - {fileID: 8385268608501720169, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
-    - {fileID: 5340921171768709230, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
-    - {fileID: 7755607650834326515, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
-    - {fileID: 6886705917183818272, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
-    - {fileID: 6706062246137927334, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
-    - {fileID: 6143206026287245857, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
-    - {fileID: 7986975994124843473, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
-    - {fileID: 3088654454569131372, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
-    - {fileID: 4576111714078615626, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
-    - {fileID: 9039969713052815207, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
-    - {fileID: 4842735551856786272, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
-    - {fileID: 4864122984069636138, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
-    - {fileID: 8625480218860255737, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
-    - {fileID: 8444559438000756095, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
-    - {fileID: 4252493819250446365, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
-    - {fileID: 42108639652496365, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
-    - {fileID: 4944938168296220496, guid: 530e225da5db4e9458fec14e28c1b8e1, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -2529,6 +2475,7 @@ MonoBehaviour:
   timeToReturn: 0.5
   currentTime: 0
   nameCollider: 
+  nameCollider2: 
   canReturn: 1
 --- !u!1 &394597679
 GameObject:
@@ -3720,6 +3667,7 @@ MonoBehaviour:
   timeToReturn: 0.5
   currentTime: 0
   nameCollider: 
+  nameCollider2: 
   canReturn: 1
 --- !u!1001 &773598425
 PrefabInstance:
@@ -4369,6 +4317,7 @@ MonoBehaviour:
   timeToReturn: 0.5
   currentTime: 0
   nameCollider: 
+  nameCollider2: 
   canReturn: 1
 --- !u!1 &971172971 stripped
 GameObject:
@@ -4400,6 +4349,7 @@ MonoBehaviour:
   timeToReturn: 0.5
   currentTime: 0
   nameCollider: 
+  nameCollider2: 
   canReturn: 1
 --- !u!1001 &978571052
 PrefabInstance:
@@ -4738,6 +4688,7 @@ MonoBehaviour:
   timeToReturn: 0.5
   currentTime: 0
   nameCollider: 
+  nameCollider2: 
   canReturn: 1
 --- !u!1001 &1130956238
 PrefabInstance:
@@ -6057,6 +6008,7 @@ MonoBehaviour:
   timeToReturn: 0.5
   currentTime: 0
   nameCollider: 
+  nameCollider2: 
   canReturn: 1
 --- !u!1 &1422865901
 GameObject:
@@ -6365,6 +6317,7 @@ MonoBehaviour:
   timeToReturn: 0.5
   currentTime: 0
   nameCollider: 
+  nameCollider2: 
   canReturn: 1
 --- !u!1 &1551093798
 GameObject:
@@ -7231,6 +7184,7 @@ MonoBehaviour:
   timeToReturn: 0.5
   currentTime: 0
   nameCollider: 
+  nameCollider2: 
   canReturn: 1
 --- !u!1 &1991792464
 GameObject:
@@ -7478,6 +7432,7 @@ MonoBehaviour:
   timeToReturn: 0.5
   currentTime: 0
   nameCollider: 
+  nameCollider2: 
   canReturn: 1
 --- !u!1 &2097073069
 GameObject:
@@ -7860,10 +7815,6 @@ PrefabInstance:
     - target: {fileID: 1478005483430980442, guid: b92ac202512bc1c40adbe8c431b992f6, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8701738340818899624, guid: b92ac202512bc1c40adbe8c431b992f6, type: 3}
-      propertyPath: tippingAngle
-      value: 80
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

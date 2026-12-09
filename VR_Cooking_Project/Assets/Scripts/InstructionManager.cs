@@ -37,12 +37,11 @@ public class InstructionManager : MonoBehaviour
         {
             case 1:
                 animationObjects[0].SetActive(true);
-
                 break;
             case 3:
                 animationObjects[1].SetActive(true);
                 break;
-            case 5:
+            case 7:
                 animationObjects[2].SetActive(true);
                 break;
             default:

@@ -6,13 +6,23 @@ public class Pourable : MonoBehaviour
     public bool isHeld;
     public bool canPour = true;
     public Transform pourPoint;
+    public float timeSpentPouring;
+    float pourCooldown = 0.5f;
     void Update()
     {
         if (isHeld && canPour)
         {
             if (CheckPouring())
             {
-                Pour();
+                if (timeSpentPouring >= pourCooldown)
+                {
+                    Pour();
+                    timeSpentPouring = 0f;
+                }
+                else
+                {
+                    timeSpentPouring += Time.deltaTime;
+                }
             }
         }
     }

@@ -8,6 +8,11 @@ public class Pan : MonoBehaviour, iHeatable
     int vegetableAmount;
     public GameObject[] prePlacedVegetables;
     public FrozenVegetable frozenVegetables;
+    int oilAmount;
+    int eggAmount;
+    public PourableLiquid eggBottle;
+    public PourableLiquid oilBottle;
+    public GameObject omelet;
 
     List<iFryable> fryingList = new List<iFryable>();
     void OnCollisionEnter(Collision collision)
@@ -91,5 +96,24 @@ public class Pan : MonoBehaviour, iHeatable
             }
         }
         
+    }
+
+    public void AddOil()
+    {
+        oilAmount++;
+        if (oilAmount > 6)
+        {
+            oilBottle.canPour = false;
+        }
+    }
+
+    public void AddEgg()
+    {
+        eggAmount++;
+        if (eggAmount > 15)
+        {
+            eggBottle.canPour = false;
+            omelet.SetActive(true);
+        }
     }
 }

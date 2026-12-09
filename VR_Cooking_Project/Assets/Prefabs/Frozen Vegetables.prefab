@@ -108,9 +108,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c1fc6e84a1fa7b2469587b7c1b53b161, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FrozenVegetable
-  tippingAngle: 0
+  tippingAngle: 80
+  isHeld: 0
   canPour: 1
   pourPoint: {fileID: 1547982458199798989}
+  timeSpentPouring: 0
   Vegetables:
   - {fileID: 8826372617669596130, guid: b08f396388158a6448f21999099499b5, type: 3}
   - {fileID: 232293475673312626, guid: 4510932986bfa3343a018dd87829d046, type: 3}
