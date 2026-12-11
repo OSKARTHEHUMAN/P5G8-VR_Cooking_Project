@@ -52,13 +52,6 @@ public class Stove : MonoBehaviour
                 heat.Heat(heatAmount * Time.fixedDeltaTime, heatAmount);
             }
         }
-        /*
-        foreach (iHeatable heat in heatingList)
-        {
-              heat.Heat(heatAmount * Time.fixedDeltaTime, maxHeat);
-        }
-
-    */
 
     }
 
